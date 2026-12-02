@@ -1,0 +1,33 @@
+{
+  "id": "venomlp-2022",
+  "title": "Venom: Lethal Protector (2022)",
+  "category": "limited",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 44461,
+      "label": "Venom: Lethal Protector (2022) #1",
+      "note": "In stores 2022-03-23"
+    },
+    {
+      "metronId": 45320,
+      "label": "Venom: Lethal Protector (2022) #2",
+      "note": "In stores 2022-05-18"
+    },
+    {
+      "metronId": 48784,
+      "label": "Venom: Lethal Protector (2022) #3",
+      "note": "In stores 2022-06-29"
+    },
+    {
+      "metronId": 49780,
+      "label": "Venom: Lethal Protector (2022) #4",
+      "note": "In stores 2022-07-20"
+    },
+    {
+      "metronId": 50995,
+      "label": "Venom: Lethal Protector (2022) #5",
+      "note": "In stores 2022-08-10"
+    }
+  ]
+}
