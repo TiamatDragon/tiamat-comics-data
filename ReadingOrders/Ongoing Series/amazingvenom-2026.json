@@ -1,0 +1,33 @@
+{
+  "id": "amazingvenom-2026",
+  "title": "The Amazing Venom (2026)",
+  "category": "ongoing",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 174663,
+      "label": "The Amazing Venom (2026) #1",
+      "note": "In stores 2026-09-30"
+    },
+    {
+      "metronId": 183014,
+      "label": "The Amazing Venom (2026) #2",
+      "note": "In stores 2026-10-28"
+    },
+    {
+      "metronId": 185798,
+      "label": "The Amazing Venom (2026) #3",
+      "note": "In stores 2026-11-25"
+    },
+    {
+      "metronId": 187916,
+      "label": "The Amazing Venom (2026) #4",
+      "note": "In stores 2026-12-23"
+    },
+    {
+      "metronId": 189259,
+      "label": "The Amazing Venom (2026) #5",
+      "note": "In stores 2027-01-06"
+    }
+  ]
+}
