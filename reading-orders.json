@@ -946,6 +946,39 @@
       ]
     },
     {
+      "id": "knull-2026",
+      "title": "Knull (2026)",
+      "category": "limited",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 159063,
+          "label": "Knull (2026) #1",
+          "note": "In stores 2026-01-14"
+        },
+        {
+          "metronId": 162209,
+          "label": "Knull (2026) #2",
+          "note": "In stores 2026-02-18"
+        },
+        {
+          "metronId": 163482,
+          "label": "Knull (2026) #3",
+          "note": "In stores 2026-03-25"
+        },
+        {
+          "metronId": 163873,
+          "label": "Knull (2026) #4",
+          "note": "In stores 2026-04-08"
+        },
+        {
+          "metronId": 169062,
+          "label": "Knull (2026) #5",
+          "note": "In stores 2026-05-13"
+        }
+      ]
+    },
+    {
       "id": "magneto-2024",
       "title": "Resurrection of Magneto (2024)",
       "category": "limited",
