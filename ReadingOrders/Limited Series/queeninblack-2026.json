@@ -1,0 +1,33 @@
+{
+  "id": "queeninblack-2026",
+  "title": "Queen In Black (2026)",
+  "category": "limited",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 172594,
+      "label": "Queen in Black (2026) #1",
+      "note": "In stores 2026-07-29"
+    },
+    {
+      "metronId": 172597,
+      "label": "Queen in Black (2026) #2",
+      "note": "In stores 2026-08-05"
+    },
+    {
+      "metronId": 173908,
+      "label": "Queen in Black (2026) #3",
+      "note": "In stores 2026-08-19"
+    },
+    {
+      "metronId": 174392,
+      "label": "Queen in Black (2026) #4",
+      "note": "In stores 2026-09-16"
+    },
+    {
+      "metronId": 174659,
+      "label": "Queen in Black (2026) #5",
+      "note": "In stores 2026-09-30"
+    }
+  ]
+}
