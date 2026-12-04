@@ -1288,6 +1288,11 @@
           "metronId": 187918,
           "label": "X-Orcists (2027) #2",
           "note": "In stores 2026-12-23"
+        },
+        {
+          "metronId": 190031,
+          "label": "X-Orcists (2027) #3",
+          "note": "In stores 2027-01-27"
         }
       ]
     },
@@ -1797,6 +1802,11 @@
           "metronId": 187765,
           "label": "Avengers (2027) #2",
           "note": "In stores 2026-12-16"
+        },
+        {
+          "metronId": 190022,
+          "label": "Avengers (2027) #3",
+          "note": "In stores 2027-01-27"
         }
       ]
     },
@@ -4475,6 +4485,11 @@
           "metronId": 188968,
           "label": "Venom (2026) #3",
           "note": "In stores 2026-12-30"
+        },
+        {
+          "metronId": 190029,
+          "label": "Venom (2026) #4",
+          "note": "In stores 2027-01-27"
         }
       ],
       "category": "ongoing"
