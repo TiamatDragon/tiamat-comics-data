@@ -2754,6 +2754,276 @@
       ]
     },
     {
+      "id": "immortalhulk-2018",
+      "title": "Immortal Hulk (2018)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 20327,
+          "label": "Immortal Hulk (2018) #0",
+          "note": "In stores 2020-09-16"
+        },
+        {
+          "metronId": 20286,
+          "label": "Immortal Hulk (2018) #1",
+          "note": "In stores 2018-06-06"
+        },
+        {
+          "metronId": 20287,
+          "label": "Immortal Hulk (2018) #2",
+          "note": "In stores 2018-07-04"
+        },
+        {
+          "metronId": 20288,
+          "label": "Immortal Hulk (2018) #3",
+          "note": "In stores 2018-07-18"
+        },
+        {
+          "metronId": 20289,
+          "label": "Immortal Hulk (2018) #4",
+          "note": "In stores 2018-08-01"
+        },
+        {
+          "metronId": 20290,
+          "label": "Immortal Hulk (2018) #5",
+          "note": "In stores 2018-09-05"
+        },
+        {
+          "metronId": 20291,
+          "label": "Immortal Hulk (2018) #6",
+          "note": "In stores 2018-09-19"
+        },
+        {
+          "metronId": 20292,
+          "label": "Immortal Hulk (2018) #7",
+          "note": "In stores 2018-10-10"
+        },
+        {
+          "metronId": 20293,
+          "label": "Immortal Hulk (2018) #8",
+          "note": "In stores 2018-11-07"
+        },
+        {
+          "metronId": 20294,
+          "label": "Immortal Hulk (2018) #9",
+          "note": "In stores 2018-11-21"
+        },
+        {
+          "metronId": 20295,
+          "label": "Immortal Hulk (2018) #10",
+          "note": "In stores 2018-12-05"
+        },
+        {
+          "metronId": 20296,
+          "label": "Immortal Hulk (2018) #11",
+          "note": "In stores 2019-01-02"
+        },
+        {
+          "metronId": 20297,
+          "label": "Immortal Hulk (2018) #12",
+          "note": "In stores 2019-01-23"
+        },
+        {
+          "metronId": 20298,
+          "label": "Immortal Hulk (2018) #13",
+          "note": "In stores 2019-02-06"
+        },
+        {
+          "metronId": 20299,
+          "label": "Immortal Hulk (2018) #14",
+          "note": "In stores 2019-03-06"
+        },
+        {
+          "metronId": 20300,
+          "label": "Immortal Hulk (2018) #15",
+          "note": "In stores 2019-03-20"
+        },
+        {
+          "metronId": 20301,
+          "label": "Immortal Hulk (2018) #16",
+          "note": "In stores 2019-04-03"
+        },
+        {
+          "metronId": 20302,
+          "label": "Immortal Hulk (2018) #17",
+          "note": "In stores 2019-05-15"
+        },
+        {
+          "metronId": 20303,
+          "label": "Immortal Hulk (2018) #18",
+          "note": "In stores 2019-05-29"
+        },
+        {
+          "metronId": 20304,
+          "label": "Immortal Hulk (2018) #19",
+          "note": "In stores 2019-06-12"
+        },
+        {
+          "metronId": 20305,
+          "label": "Immortal Hulk (2018) #20",
+          "note": "In stores 2019-07-03"
+        },
+        {
+          "metronId": 20306,
+          "label": "Immortal Hulk (2018) #21",
+          "note": "In stores 2019-07-17"
+        },
+        {
+          "metronId": 20307,
+          "label": "Immortal Hulk (2018) #22",
+          "note": "In stores 2019-08-07"
+        },
+        {
+          "metronId": 20308,
+          "label": "Immortal Hulk (2018) #23",
+          "note": "In stores 2019-09-04"
+        },
+        {
+          "metronId": 20309,
+          "label": "Immortal Hulk (2018) #24",
+          "note": "In stores 2019-10-02"
+        },
+        {
+          "metronId": 20310,
+          "label": "Immortal Hulk (2018) #25",
+          "note": "In stores 2019-10-23"
+        },
+        {
+          "metronId": 20311,
+          "label": "Immortal Hulk (2018) #26",
+          "note": "In stores 2019-11-06"
+        },
+        {
+          "metronId": 20312,
+          "label": "Immortal Hulk (2018) #27",
+          "note": "In stores 2019-11-20"
+        },
+        {
+          "metronId": 20313,
+          "label": "Immortal Hulk (2018) #28",
+          "note": "In stores 2019-12-11"
+        },
+        {
+          "metronId": 20314,
+          "label": "Immortal Hulk (2018) #29",
+          "note": "In stores 2020-01-08"
+        },
+        {
+          "metronId": 20315,
+          "label": "Immortal Hulk (2018) #30",
+          "note": "In stores 2020-01-29"
+        },
+        {
+          "metronId": 20316,
+          "label": "Immortal Hulk (2018) #31",
+          "note": "In stores 2020-02-12"
+        },
+        {
+          "metronId": 20317,
+          "label": "Immortal Hulk (2018) #32",
+          "note": "In stores 2020-03-11"
+        },
+        {
+          "metronId": 20318,
+          "label": "Immortal Hulk (2018) #33",
+          "note": "In stores 2020-03-25"
+        },
+        {
+          "metronId": 20319,
+          "label": "Immortal Hulk (2018) #34",
+          "note": "In stores 2020-06-24"
+        },
+        {
+          "metronId": 20320,
+          "label": "Immortal Hulk (2018) #35",
+          "note": "In stores 2020-07-15"
+        },
+        {
+          "metronId": 20321,
+          "label": "Immortal Hulk (2018) #36",
+          "note": "In stores 2020-08-12"
+        },
+        {
+          "metronId": 20322,
+          "label": "Immortal Hulk (2018) #37",
+          "note": "In stores 2020-09-16"
+        },
+        {
+          "metronId": 20323,
+          "label": "Immortal Hulk (2018) #38",
+          "note": "In stores 2020-10-14"
+        },
+        {
+          "metronId": 20324,
+          "label": "Immortal Hulk (2018) #39",
+          "note": "In stores 2020-10-28"
+        },
+        {
+          "metronId": 20325,
+          "label": "Immortal Hulk (2018) #40",
+          "note": "In stores 2020-11-18"
+        },
+        {
+          "metronId": 20326,
+          "label": "Immortal Hulk (2018) #41",
+          "note": "In stores 2020-12-16"
+        },
+        {
+          "metronId": 22537,
+          "label": "Immortal Hulk (2018) #42",
+          "note": "In stores 2021-01-13"
+        },
+        {
+          "metronId": 24252,
+          "label": "Immortal Hulk (2018) #43",
+          "note": "In stores 2021-02-03"
+        },
+        {
+          "metronId": 26581,
+          "label": "Immortal Hulk (2018) #44",
+          "note": "In stores 2021-03-10"
+        },
+        {
+          "metronId": 28322,
+          "label": "Immortal Hulk (2018) #45",
+          "note": "In stores 2021-04-07"
+        },
+        {
+          "metronId": 29921,
+          "label": "Immortal Hulk (2018) #46",
+          "note": "In stores 2021-05-05"
+        },
+        {
+          "metronId": 31274,
+          "label": "Immortal Hulk (2018) #47",
+          "note": "In stores 2021-06-02"
+        },
+        {
+          "metronId": 33674,
+          "label": "Immortal Hulk (2018) #48",
+          "note": "In stores 2021-07-07"
+        },
+        {
+          "metronId": 35349,
+          "label": "Immortal Hulk (2018) #49",
+          "note": "In stores 2021-08-04"
+        },
+        {
+          "metronId": 39173,
+          "label": "Immortal Hulk (2018) #50",
+          "note": "In stores 2021-10-13"
+        }
+      ]
+    },
+    {
+      "id": "immortalhulk-2026",
+      "title": "Immortal Hulk (2018)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": []
+    },
+    {
       "id": "infernalhulk-2026",
       "title": "Infernal Hulk (2026)",
       "category": "ongoing",
