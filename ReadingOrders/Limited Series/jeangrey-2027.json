@@ -1,0 +1,23 @@
+{
+  "id": "jeangrey-2027",
+  "title": "Jean Grey (2027)",
+  "category": "limited",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 185793,
+      "label": "Jean Grey (2027) #1",
+      "note": "In stores 2026-11-25"
+    },
+    {
+      "metronId": 188965,
+      "label": "Jean Grey (2027) #2",
+      "note": "In stores 2026-12-30"
+    },
+    {
+      "metronId": 190024,
+      "label": "Jean Grey (2027) #3",
+      "note": "In stores 2027-01-27"
+    }
+  ]
+}
