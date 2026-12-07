@@ -5378,6 +5378,7 @@
     {
       "id": "avengers",
       "name": "Avengers",
+      "image": "https://static.metron.cloud/media/team/2018/11/14/avengers.png",
       "orderIds": [
         "avengers-2023",
         "avengers-2027"
@@ -5386,6 +5387,7 @@
     {
       "id": "black-cat",
       "name": "Black Cat",
+      "image": "https://static.metron.cloud/media/character/2018/11/30/black-cat.jpg",
       "orderIds": [
         "blackcat-2025"
       ]
@@ -5393,6 +5395,7 @@
     {
       "id": "black-knight",
       "name": "Black Knight",
+      "image": "https://static.metron.cloud/media/character/2022/02/12/black-knight.jpg",
       "orderIds": [
         "blackknight-2021"
       ]
@@ -5400,6 +5403,7 @@
     {
       "id": "black-panther",
       "name": "Black Panther",
+      "image": "https://static.metron.cloud/media/character/2018/11/14/black-panther.png",
       "orderIds": [
         "blackpanther-2026",
         "blackpanthernamor-2026",
@@ -5418,6 +5422,7 @@
     {
       "id": "captain-america",
       "name": "Captain America",
+      "image": "https://static.metron.cloud/media/character/2018/11/14/captain-america.jpg",
       "orderIds": [
         "captainamerica-2025",
         "swcaptainamerica-2025",
@@ -5435,6 +5440,7 @@
     {
       "id": "cyclops",
       "name": "Cyclops",
+      "image": "https://static.metron.cloud/media/character/2018/11/23/cyclops.jpg",
       "orderIds": [
         "cylcops-2026"
       ]
@@ -5442,6 +5448,7 @@
     {
       "id": "daredevil",
       "name": "Daredevil",
+      "image": "https://static.metron.cloud/media/character/2018/12/01/daredevil.jpg",
       "orderIds": [
         "daredevil-2023",
         "daredevil-2026"
@@ -5450,6 +5457,7 @@
     {
       "id": "deadpool",
       "name": "Deadpool",
+      "image": "https://static.metron.cloud/media/character/2018/11/15/deadpool.jpg",
       "orderIds": [
         "deadpool-2026"
       ]
@@ -5457,6 +5465,7 @@
     {
       "id": "doctor-strange",
       "name": "Doctor Strange",
+      "image": "https://static.metron.cloud/media/character/2018/11/14/doctor-strange.jpg",
       "orderIds": [
         "doctorstrange-2021",
         "doctorstrangeofasgard-2025",
@@ -5468,6 +5477,7 @@
     {
       "id": "fantastic-four",
       "name": "Fantastic Four",
+      "image": "https://static.metron.cloud/media/team/2018/11/15/ff.jpg",
       "orderIds": [
         "fantasticfour-2025"
       ]
@@ -5475,6 +5485,7 @@
     {
       "id": "gambit",
       "name": "Gambit",
+      "image": "https://static.metron.cloud/media/character/2018/12/07/dambit.jpg",
       "orderIds": [
         "Gambit-2022",
         "gambit-2026",
@@ -5484,6 +5495,7 @@
     {
       "id": "hawkeye",
       "name": "Hawkeye",
+      "image": "https://static.metron.cloud/media/character/2018/11/14/hawkeye.jpg",
       "orderIds": [
         "blackwidow-2024"
       ]
@@ -5491,6 +5503,7 @@
     {
       "id": "hela",
       "name": "Hela",
+      "image": "https://static.metron.cloud/media/character/2018/12/22/hela.jpg",
       "orderIds": [
         "queeninblackhela-2026"
       ]
@@ -5498,6 +5511,7 @@
     {
       "id": "hulk",
       "name": "Hulk",
+      "image": "https://static.metron.cloud/media/character/2018/11/14/hulk.jpg",
       "orderIds": [
         "immortalhulk-2018",
         "infernalhulk-2026"
@@ -5506,6 +5520,7 @@
     {
       "id": "iron-man",
       "name": "Iron Man",
+      "image": "https://static.metron.cloud/media/character/2018/11/14/iron-man.jpg",
       "orderIds": [
         "ironman-2026",
         "civil-war-2006",
@@ -5515,6 +5530,7 @@
     {
       "id": "jean-grey",
       "name": "Jean Grey",
+      "image": "https://static.metron.cloud/media/character/2018/11/23/jean-grey.jpg",
       "orderIds": [
         "jeangrey-2023",
         "jeangrey-2027",
@@ -5524,6 +5540,7 @@
     {
       "id": "knull",
       "name": "Knull",
+      "image": "https://static.metron.cloud/media/character/2020/12/02/knull.jpg",
       "orderIds": [
         "knull-2026",
         "kinginblack-2021"
@@ -5532,6 +5549,7 @@
     {
       "id": "magneto",
       "name": "Magneto",
+      "image": "https://static.metron.cloud/media/character/2018/12/27/magneto.jpg",
       "orderIds": [
         "magneto-2024"
       ]
@@ -5547,6 +5565,7 @@
     {
       "id": "moon-knight",
       "name": "Moon Knight",
+      "image": "https://static.metron.cloud/media/character/2018/11/15/moon-knight.jpg",
       "orderIds": [
         "moonknight-2026"
       ]
@@ -5554,6 +5573,7 @@
     {
       "id": "namor",
       "name": "Namor",
+      "image": "https://static.metron.cloud/media/character/2018/11/15/namor.jpg",
       "orderIds": [
         "blackpanthernamor-2026"
       ]
@@ -5561,6 +5581,7 @@
     {
       "id": "nightcrawler",
       "name": "Nightcrawler",
+      "image": "https://static.metron.cloud/media/character/2018/12/14/nightcrawler.jpg",
       "orderIds": [
         "nightcrawler-2023"
       ]
@@ -5568,6 +5589,7 @@
     {
       "id": "punisher",
       "name": "Punisher",
+      "image": "https://static.metron.cloud/media/character/2018/12/08/punisher.jpg",
       "orderIds": [
         "punisher-2026"
       ]
@@ -5575,6 +5597,7 @@
     {
       "id": "rogue",
       "name": "Rogue",
+      "image": "https://static.metron.cloud/media/character/2018/12/07/rogue.jpg",
       "orderIds": [
         "rogue-2026"
       ]
@@ -5582,6 +5605,7 @@
     {
       "id": "scarlet-witch",
       "name": "Scarlet Witch",
+      "image": "https://static.metron.cloud/media/character/2018/11/15/scarlet-witch.jpg",
       "orderIds": [
         "scarletwitch-2025",
         "scarletwitch-2024",
@@ -5591,6 +5615,7 @@
     {
       "id": "spider-man",
       "name": "Spider-Man",
+      "image": "https://static.metron.cloud/media/character/2023/08/31/spider-man.png",
       "orderIds": [
         "milesmorales-2023",
         "milesmorales-2026",
@@ -5610,6 +5635,7 @@
     {
       "id": "thor",
       "name": "Thor",
+      "image": "https://static.metron.cloud/media/character/2025/09/12/e263d209295847f58b722b05c58d3c3f.jpg",
       "orderIds": [
         "queeninblackthor-2026",
         "thor-2025"
@@ -5618,6 +5644,7 @@
     {
       "id": "venom",
       "name": "Venom",
+      "image": "https://static.metron.cloud/media/character/2019/05/05/venom.jpg",
       "orderIds": [
         "queeninblackvu-2026",
         "venomlp-2022",
@@ -5634,6 +5661,7 @@
     {
       "id": "vision",
       "name": "Vision",
+      "image": "https://static.metron.cloud/media/character/2018/12/07/vision.jpg",
       "orderIds": [
         "scarletwitch-2025"
       ]
@@ -5641,6 +5669,7 @@
     {
       "id": "wolverine",
       "name": "Wolverine",
+      "image": "https://static.metron.cloud/media/character/2018/11/15/wolverine.jpg",
       "orderIds": [
         "wolverine-2024"
       ]
@@ -5648,6 +5677,7 @@
     {
       "id": "x-men",
       "name": "X-Men",
+      "image": "https://static.metron.cloud/media/team/2018/11/15/x-men.jpg",
       "orderIds": [
         "xmen-2023",
         "astxmen-2024",
@@ -5663,6 +5693,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/15/1496043-alewing2.jpg",
       "orderIds": [
         "immortalhulk-2018",
         "Venom-2022",
@@ -5692,6 +5723,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2023/03/10/a-paknadel.jpg",
       "orderIds": [
         "cylcops-2026",
         "astxmen-2024"
@@ -5703,6 +5735,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2021/05/11/a-wong.jpg",
       "orderIds": [
         "captainmarvel-2023"
       ]
@@ -5713,6 +5746,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2023/03/18/a-allen.jpg",
       "orderIds": [
         "doctorstrange-2025",
         "xorcists-2024"
@@ -5724,6 +5758,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/26/ben-percy.jpeg",
       "orderIds": [
         "deadpool-2026",
         "punisher-2026"
@@ -5735,6 +5770,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/25/bernard-chang.jpeg",
       "orderIds": [
         "jeangrey-2023",
         "scarletwitch-2026"
@@ -5746,6 +5782,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/27/b-hill.jpg",
       "orderIds": [
         "milesmorales-2026"
       ]
@@ -5756,6 +5793,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2023/08/20/carols-gomez.jpg",
       "orderIds": [
         "venom-2025"
       ]
@@ -5766,6 +5804,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/01/15/c-magno.jpg",
       "orderIds": [
         "queeninblackhela-2026",
         "doctorstrangeofasgard-2025"
@@ -5777,6 +5816,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/02/Carmen_Carnero.jpg",
       "orderIds": [
         "exmen-2023",
         "ironman-2026"
@@ -5788,6 +5828,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/01/16/c-soule.jpg",
       "orderIds": [
         "queeninblackvu-2026",
         "venom-2026"
@@ -5799,6 +5840,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/23/Chip-Zdarsky.jpg",
       "orderIds": [
         "avengers-2027",
         "captainamerica-2025"
@@ -5820,6 +5862,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/15/chris-claremont.jpg",
       "orderIds": [
         "Gambit-2022",
         "gambit-2026"
@@ -5832,6 +5875,7 @@
         "Artist",
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/22/christian-ward.jpg",
       "orderIds": [
         "doctorstrange-2025"
       ]
@@ -5842,6 +5886,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/11/384px-Clay_Mann_2014.jpg",
       "orderIds": [
         "Gambit-2012"
       ]
@@ -5852,6 +5897,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2021/05/24/c-ziglar.jpg",
       "orderIds": [
         "milesmorales-2023"
       ]
@@ -5862,6 +5908,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/12/David_Michelinie.jpg",
       "orderIds": [
         "venomlp-2022",
         "venomlp2-2023"
@@ -5873,6 +5920,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/05/Derek-Landy.jpeg",
       "orderIds": [
         "doctorstrange-2025",
         "doctorstrangeofasgard-2025",
@@ -5885,6 +5933,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2024/02/20/d-pramanik.jpg",
       "orderIds": [
         "moonknight-2026"
       ]
@@ -5895,6 +5944,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/11/donny-cates.jpg",
       "orderIds": [
         "Venom-2018",
         "kinginblack-2021"
@@ -5916,6 +5966,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2023/07/28/e-schultz.jpg",
       "orderIds": [
         "blackwidowv-2024",
         "rogue-2026"
@@ -5927,6 +5978,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2023/09/08/e-parker.jpg",
       "orderIds": [
         "blackpanthernamor-2026"
       ]
@@ -5937,6 +5989,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2021/09/11/Evan-Narcisse.jpg",
       "orderIds": [
         "swcaptainamerica-2025"
       ]
@@ -5947,6 +6000,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/01/01/e-ewing.jpg",
       "orderIds": [
         "blackpanther-2023",
         "exmen-2023"
@@ -5958,6 +6012,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2025/09/01/f-karami.jpg",
       "orderIds": [
         "venomlp2-2023"
       ]
@@ -5988,6 +6043,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/15/Willow-Wilson.jpg",
       "orderIds": [
         "blackcat-2025"
       ]
@@ -5998,6 +6054,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/15/g-shaw.jpg",
       "orderIds": [
         "deadpool-2026"
       ]
@@ -6008,6 +6065,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/15/gerardo-sandoval.jpeg",
       "orderIds": [
         "Venom-2017"
       ]
@@ -6018,6 +6076,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/31/g-peralta.jpg",
       "orderIds": [
         "xorcists-2024"
       ]
@@ -6028,6 +6087,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2021/05/24/gleb.jpg",
       "orderIds": [
         "blackcat-2025"
       ]
@@ -6038,6 +6098,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/10/greg-pak.jpg",
       "orderIds": [
         "swcaptainamerica-2025"
       ]
@@ -6048,6 +6109,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2023/09/08/g-sheridan.jpg",
       "orderIds": [
         "blackpanthernamor-2026"
       ]
@@ -6058,6 +6120,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/15/humberto-ramos.jpg",
       "orderIds": [
         "fantasticfour-2025"
       ]
@@ -6068,6 +6131,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/03/03/coello.jpg",
       "orderIds": [
         "queeninblack-2026"
       ]
@@ -6078,6 +6142,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/01/14/Ig-Guara.jpg",
       "orderIds": [
         "doctorstrange-2025"
       ]
@@ -6100,6 +6165,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/07/16/straczynski.jpeg",
       "orderIds": [
         "doctorstrange-2025"
       ]
@@ -6110,6 +6176,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/07/17/j-camagni.jpg",
       "orderIds": [
         "scarletwitch-2024"
       ]
@@ -6120,6 +6187,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/12/james-asmus.jpg",
       "orderIds": [
         "Gambit-2012"
       ]
@@ -6130,6 +6198,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/24/jed-mackay.jpg",
       "orderIds": [
         "doctorstrange-2021",
         "doctorstrange-2023",
@@ -6145,6 +6214,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/12/Joe_Bennett.jpg",
       "orderIds": [
         "immortalhulk-2018"
       ]
@@ -6155,6 +6225,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/13/joe_kelly.jpg",
       "orderIds": [
         "spider-man-2025"
       ]
@@ -6165,6 +6236,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/13/john-romita-jr.jpg",
       "orderIds": [
         "spider-man-2025"
       ]
@@ -6175,6 +6247,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2023/04/15/VzmIkql2_400x400.jpg",
       "orderIds": [
         "amazingvenom-2026"
       ]
@@ -6185,6 +6258,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/12/jose-luis.jpg",
       "orderIds": [
         "punisher-2026"
       ]
@@ -6195,6 +6269,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/18/joshua-williamson.jpg",
       "orderIds": [
         "ironman-2026"
       ]
@@ -6205,6 +6280,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/26/Juan-Antonio-Ramirez.jpg",
       "orderIds": [
         "knull-2026",
         "queeninblackvu-2026"
@@ -6216,6 +6292,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/01/09/k-thompson.jpg",
       "orderIds": [
         "blackwidow-2020"
       ]
@@ -6226,6 +6303,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/05/kieron-gillen.jpg",
       "orderIds": [
         "xmen-2023"
       ]
@@ -6246,6 +6324,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/21/lee-garbett.jpg",
       "orderIds": [
         "daredevil-2026"
       ]
@@ -6266,6 +6345,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/10/louise-simonson.jpg",
       "orderIds": [
         "jeangrey-2023"
       ]
@@ -6276,6 +6356,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/10/05/Lucas-Werneck.jpg",
       "orderIds": [
         "storm-2024"
       ]
@@ -6286,6 +6367,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/01/01/Luciano-Vecchio.jpg",
       "orderIds": [
         "blackwidowv-2024"
       ]
@@ -6306,6 +6388,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/01/27/luke-ross.jpg",
       "orderIds": [
         "amazingvenom-2026"
       ]
@@ -6316,6 +6399,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/11/marco-checchetto.jpg",
       "orderIds": [
         "avengers-2027"
       ]
@@ -6326,6 +6410,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/13/Millar_Lge.jpg",
       "orderIds": [
         "civil-war-2006"
       ]
@@ -6336,6 +6421,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2026/03/09/2271596-mike_costa.jpg",
       "orderIds": [
         "Venom-2017"
       ]
@@ -6357,6 +6443,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/24/n-klein.jpg",
       "orderIds": [
         "infernalhulk-2026"
       ]
@@ -6367,6 +6454,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/27/nico-leon.jpeg",
       "orderIds": [
         "milesmorales-2026"
       ]
@@ -6377,6 +6465,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/07/10/Oscar_Bazaldua.jpg",
       "orderIds": [
         "captainmarvel-2023"
       ]
@@ -6387,6 +6476,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/15/Paco-Medina.jpg",
       "orderIds": [
         "nightcrawler-2023"
       ]
@@ -6397,6 +6487,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/05/22/p-villanelli.jpeg",
       "orderIds": [
         "blackwidow-2024"
       ]
@@ -6407,6 +6498,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/22/pasqual_ferry.jpg",
       "orderIds": [
         "thor-2025"
       ]
@@ -6417,6 +6509,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/11/pepe_larraz.jpeg",
       "orderIds": [
         "spider-man-2025"
       ]
@@ -6427,6 +6520,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/01/23/johnson.jpg",
       "orderIds": [
         "infernalhulk-2026"
       ]
@@ -6447,6 +6541,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/03/13/ram-v.jpg",
       "orderIds": [
         "Venom-2022"
       ]
@@ -6467,6 +6562,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/02/25/r-antonio.jpg",
       "orderIds": [
         "cylcops-2026",
         "jeangrey-2027"
@@ -6478,6 +6574,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/15/Roger-Stern.jpg",
       "orderIds": [
         "doctorstrange-2025"
       ]
@@ -6488,6 +6585,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/14/Ron_Lim.jpg",
       "orderIds": [
         "doctorstrange-2025"
       ]
@@ -6498,6 +6596,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/08/22/r-north.jpg",
       "orderIds": [
         "fantasticfour-2025"
       ]
@@ -6508,6 +6607,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/23/ryan-stegman.jpeg",
       "orderIds": [
         "Venom-2018",
         "kinginblack-2021"
@@ -6519,6 +6619,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/01/29/s-ahmed.jpg",
       "orderIds": [
         "daredevil-2023",
         "wolverine-2024"
@@ -6530,6 +6631,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/02/Sergio-Fernandez-Davila.jpg",
       "orderIds": [
         "queeninblackthor-2026",
         "blackknight-2021"
@@ -6541,6 +6643,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2022/04/13/sid-kotian.jpg",
       "orderIds": [
         "Gambit-2022"
       ]
@@ -6551,6 +6654,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2020/01/22/s-spurrier.jpg",
       "orderIds": [
         "blackknight-2021",
         "nightcrawler-2023"
@@ -6573,6 +6677,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2020/02/01/s-phillips.webp",
       "orderIds": [
         "blackwidow-2024",
         "daredevil-2026",
@@ -6585,6 +6690,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/11/15/steve-mcniven.jpg",
       "orderIds": [
         "civil-war-2006"
       ]
@@ -6595,6 +6701,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/03/Steve-Orlando.jpg",
       "orderIds": [
         "scarletwitch-2025",
         "scarletwitch-2024",
@@ -6607,6 +6714,7 @@
       "roles": [
         "Writer"
       ],
+      "image": "https://static.metron.cloud/media/creator/2025/07/01/tomwaltz1-avatar-_SHORTCODE_-20250701_202404_339481324.jpg",
       "orderIds": [
         "knull-2026",
         "queeninblackdld-2026"
@@ -6628,6 +6736,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2019/07/27/v-delandro.jpg",
       "orderIds": [
         "milesmorales-2026",
         "swcaptainamerica-2025"
@@ -6639,6 +6748,7 @@
       "roles": [
         "Artist"
       ],
+      "image": "https://static.metron.cloud/media/creator/2018/12/23/Valerio-Schiti.jpg",
       "orderIds": [
         "captainamerica-2025"
       ]
