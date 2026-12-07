@@ -1,16 +1,1012 @@
 {
   "about": "Writers and artists to browse reading orders by. orders: reading-order ids they worked on. roles: shown under the name in the app. match works as in characters.json but is rarely needed here. Add-CreatorsFromMetron.ps1 adds creators from Metron; you can also edit by hand.",
   "creators": [
-    { "id": "al-ewing",       "name": "Al Ewing",       "roles": ["Writer"], "orders": ["immortalhulk-2018", "Venom-2022", "magneto-2024"] },
-    { "id": "donny-cates",    "name": "Donny Cates",    "roles": ["Writer"], "orders": ["Venom-2018", "kinginblack-2021"] },
-    { "id": "jed-mackay",     "name": "Jed MacKay",     "roles": ["Writer"], "orders": ["doctorstrange-2021", "doctorstrange-2023", "avengers-2023", "xmen-2024"] },
-    { "id": "joe-bennett",    "name": "Joe Bennett",    "roles": ["Artist"], "orders": ["immortalhulk-2018"] },
-    { "id": "kelly-thompson", "name": "Kelly Thompson", "roles": ["Writer"], "orders": ["blackwidow-2020"] },
-    { "id": "kieron-gillen",  "name": "Kieron Gillen",  "roles": ["Writer"], "orders": ["xmen-2023"] },
-    { "id": "mark-millar",    "name": "Mark Millar",    "roles": ["Writer"], "orders": ["civil-war-2006"] },
-    { "id": "ram-v",          "name": "Ram V",          "roles": ["Writer"], "orders": ["Venom-2022"] },
-    { "id": "ryan-stegman",   "name": "Ryan Stegman",   "roles": ["Artist"], "orders": ["Venom-2018", "kinginblack-2021"] },
-    { "id": "saladin-ahmed",  "name": "Saladin Ahmed",  "roles": ["Writer"], "orders": ["daredevil-2023", "wolverine-2024"] },
-    { "id": "steve-mcniven",  "name": "Steve McNiven",  "roles": ["Artist"], "orders": ["civil-war-2006"] }
+    {
+      "id": "al-ewing",
+      "name": "Al Ewing",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "immortalhulk-2018",
+        "Venom-2022",
+        "magneto-2024",
+        "queeninblackhela-2026",
+        "queeninblackthor-2026",
+        "knull-2026",
+        "queeninblack-2026",
+        "queeninblackdld-2026",
+        "thor-2025",
+        "venom-2025"
+      ]
+    },
+    {
+      "id": "alessandro-miracolo",
+      "name": "Alessandro Miracolo",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "phoenix-2024"
+      ]
+    },
+    {
+      "id": "alex-paknadel",
+      "name": "Alex Paknadel",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "cylcops-2026",
+        "astxmen-2024"
+      ]
+    },
+    {
+      "id": "alyssa-wong",
+      "name": "Alyssa Wong",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "captainmarvel-2023"
+      ]
+    },
+    {
+      "id": "ashley-allen",
+      "name": "Ashley Allen",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "doctorstrange-2025",
+        "xorcists-2024"
+      ]
+    },
+    {
+      "id": "benjamin-percy",
+      "name": "Benjamin Percy",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "deadpool-2026",
+        "punisher-2026"
+      ]
+    },
+    {
+      "id": "bernard-chang",
+      "name": "Bernard Chang",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "jeangrey-2023",
+        "scarletwitch-2026"
+      ]
+    },
+    {
+      "id": "bryan-hill",
+      "name": "Bryan Hill",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "milesmorales-2026"
+      ]
+    },
+    {
+      "id": "carlos-gomez",
+      "name": "Carlos Gómez",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "venom-2025"
+      ]
+    },
+    {
+      "id": "carlos-magno",
+      "name": "Carlos Magno",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "queeninblackhela-2026",
+        "doctorstrangeofasgard-2025"
+      ]
+    },
+    {
+      "id": "carmen-nunez-carnero",
+      "name": "Carmen Nunez Carnero",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "exmen-2023",
+        "ironman-2026"
+      ]
+    },
+    {
+      "id": "charles-soule",
+      "name": "Charles Soule",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "queeninblackvu-2026",
+        "venom-2026"
+      ]
+    },
+    {
+      "id": "chip-zdarsky",
+      "name": "Chip Zdarsky",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "avengers-2027",
+        "captainamerica-2025"
+      ]
+    },
+    {
+      "id": "chris-allen",
+      "name": "Chris Allen",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "blackpanther-2023"
+      ]
+    },
+    {
+      "id": "chris-claremont",
+      "name": "Chris Claremont",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "Gambit-2022",
+        "gambit-2026"
+      ]
+    },
+    {
+      "id": "christian-ward",
+      "name": "Christian Ward",
+      "roles": [
+        "Artist",
+        "Writer"
+      ],
+      "orders": [
+        "doctorstrange-2025"
+      ]
+    },
+    {
+      "id": "clay-mann",
+      "name": "Clay Mann",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "Gambit-2012"
+      ]
+    },
+    {
+      "id": "cody-ziglar",
+      "name": "Cody Ziglar",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "milesmorales-2023"
+      ]
+    },
+    {
+      "id": "david-michelinie",
+      "name": "David Michelinie",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "venomlp-2022",
+        "venomlp2-2023"
+      ]
+    },
+    {
+      "id": "derek-landy",
+      "name": "Derek Landy",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "doctorstrange-2025",
+        "doctorstrangeofasgard-2025",
+        "doctorstrange-2026"
+      ]
+    },
+    {
+      "id": "devmalya-pramanik",
+      "name": "Devmalya Pramanik",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "moonknight-2026"
+      ]
+    },
+    {
+      "id": "donny-cates",
+      "name": "Donny Cates",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "Venom-2018",
+        "kinginblack-2021"
+      ]
+    },
+    {
+      "id": "eder-messias",
+      "name": "Eder Messias",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "swcaptainamerica-2025"
+      ]
+    },
+    {
+      "id": "erica-schultz",
+      "name": "Erica Schultz",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "blackwidowv-2024",
+        "rogue-2026"
+      ]
+    },
+    {
+      "id": "ethan-s-parker",
+      "name": "Ethan S. Parker",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "blackpanthernamor-2026"
+      ]
+    },
+    {
+      "id": "evan-narcisse",
+      "name": "Evan Narcisse",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "swcaptainamerica-2025"
+      ]
+    },
+    {
+      "id": "eve-ewing",
+      "name": "Eve Ewing",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "blackpanther-2023",
+        "exmen-2023"
+      ]
+    },
+    {
+      "id": "farid-karami",
+      "name": "Farid Karami",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "venomlp2-2023"
+      ]
+    },
+    {
+      "id": "federica-mancin",
+      "name": "Federica Mancin",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "storm-2026"
+      ]
+    },
+    {
+      "id": "federico-vicentini",
+      "name": "Federico Vicentini",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "milesmorales-2023"
+      ]
+    },
+    {
+      "id": "g-willow-wilson",
+      "name": "G. Willow Wilson",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "blackcat-2025"
+      ]
+    },
+    {
+      "id": "geoff-shaw",
+      "name": "Geoff Shaw",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "deadpool-2026"
+      ]
+    },
+    {
+      "id": "gerardo-sandoval",
+      "name": "Gerardo Sandoval",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "Venom-2017"
+      ]
+    },
+    {
+      "id": "german-peralta",
+      "name": "Germán Peralta",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "xorcists-2024"
+      ]
+    },
+    {
+      "id": "gleb-melnikov",
+      "name": "Gleb Melnikov",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "blackcat-2025"
+      ]
+    },
+    {
+      "id": "greg-pak",
+      "name": "Greg Pak",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "swcaptainamerica-2025"
+      ]
+    },
+    {
+      "id": "griffin-sheridan",
+      "name": "Griffin Sheridan",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "blackpanthernamor-2026"
+      ]
+    },
+    {
+      "id": "humberto-ramos",
+      "name": "Humberto Ramos",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "fantasticfour-2025"
+      ]
+    },
+    {
+      "id": "iban-coello",
+      "name": "Iban Coello",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "queeninblack-2026"
+      ]
+    },
+    {
+      "id": "ig-guara-barros",
+      "name": "Ig Guara Barros",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "doctorstrange-2025"
+      ]
+    },
+    {
+      "id": "ivan-fiorelli",
+      "name": "Ivan Fiorelli",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "doctorstrange-2025",
+        "venomlp-2022",
+        "doctorstrange-2026"
+      ]
+    },
+    {
+      "id": "j-michael-straczynski",
+      "name": "J. Michael Straczynski",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "doctorstrange-2025"
+      ]
+    },
+    {
+      "id": "jacopo-camagni",
+      "name": "Jacopo Camagni",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "scarletwitch-2024"
+      ]
+    },
+    {
+      "id": "james-asmus",
+      "name": "James Asmus",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "Gambit-2012"
+      ]
+    },
+    {
+      "id": "jed-mackay",
+      "name": "Jed MacKay",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "doctorstrange-2021",
+        "doctorstrange-2023",
+        "avengers-2023",
+        "xmen-2024",
+        "jeangrey-2027",
+        "moonknight-2026"
+      ]
+    },
+    {
+      "id": "joe-bennett",
+      "name": "Joe Bennett",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "immortalhulk-2018"
+      ]
+    },
+    {
+      "id": "joe-kelly",
+      "name": "Joe Kelly",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "spider-man-2025"
+      ]
+    },
+    {
+      "id": "john-romita-jr",
+      "name": "John Romita Jr.",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "spider-man-2025"
+      ]
+    },
+    {
+      "id": "jordan-morris",
+      "name": "Jordan Morris",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "amazingvenom-2026"
+      ]
+    },
+    {
+      "id": "jose-luis",
+      "name": "José Luís",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "punisher-2026"
+      ]
+    },
+    {
+      "id": "joshua-williamson",
+      "name": "Joshua Williamson",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "ironman-2026"
+      ]
+    },
+    {
+      "id": "juanan-ramirez",
+      "name": "Juanan Ramírez",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "knull-2026",
+        "queeninblackvu-2026"
+      ]
+    },
+    {
+      "id": "kelly-thompson",
+      "name": "Kelly Thompson",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "blackwidow-2020"
+      ]
+    },
+    {
+      "id": "kieron-gillen",
+      "name": "Kieron Gillen",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "xmen-2023"
+      ]
+    },
+    {
+      "id": "lee-ferguson",
+      "name": "Lee Ferguson",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "doctorstrange-2025"
+      ]
+    },
+    {
+      "id": "lee-garbett",
+      "name": "Lee Garbett",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "daredevil-2026"
+      ]
+    },
+    {
+      "id": "lorenzo-tammetta",
+      "name": "Lorenzo Tammetta",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "scarletwitch-2025"
+      ]
+    },
+    {
+      "id": "louise-simonson",
+      "name": "Louise Simonson",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "jeangrey-2023"
+      ]
+    },
+    {
+      "id": "lucas-werneck",
+      "name": "Lucas Werneck",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "storm-2024"
+      ]
+    },
+    {
+      "id": "luciano-vecchio",
+      "name": "Luciano Vecchio",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "blackwidowv-2024"
+      ]
+    },
+    {
+      "id": "luigi-zagaria",
+      "name": "Luigi Zagaria",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "rogue-2026"
+      ]
+    },
+    {
+      "id": "luke-ross",
+      "name": "Luke Ross",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "amazingvenom-2026"
+      ]
+    },
+    {
+      "id": "marco-checchetto",
+      "name": "Marco Checchetto",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "avengers-2027"
+      ]
+    },
+    {
+      "id": "mark-millar",
+      "name": "Mark Millar",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "civil-war-2006"
+      ]
+    },
+    {
+      "id": "mike-costa",
+      "name": "Mike Costa",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "Venom-2017"
+      ]
+    },
+    {
+      "id": "murewa-ayodele",
+      "name": "Murewa Ayodele",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "storm-2026",
+        "storm-2024"
+      ]
+    },
+    {
+      "id": "nic-klein",
+      "name": "Nic Klein",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "infernalhulk-2026"
+      ]
+    },
+    {
+      "id": "nico-leon",
+      "name": "Nico Leon",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "milesmorales-2026"
+      ]
+    },
+    {
+      "id": "oscar-bazaldua",
+      "name": "Oscar Bazaldua",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "captainmarvel-2023"
+      ]
+    },
+    {
+      "id": "paco-medina",
+      "name": "Paco Medina",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "nightcrawler-2023"
+      ]
+    },
+    {
+      "id": "paolo-villanelli",
+      "name": "Paolo Villanelli",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "blackwidow-2024"
+      ]
+    },
+    {
+      "id": "pasqual-ferry",
+      "name": "Pasqual Ferry",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "thor-2025"
+      ]
+    },
+    {
+      "id": "pepe-larraz",
+      "name": "Pepe Larraz",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "spider-man-2025"
+      ]
+    },
+    {
+      "id": "phillip-kennedy-johnson",
+      "name": "Phillip Kennedy Johnson",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "infernalhulk-2026"
+      ]
+    },
+    {
+      "id": "phillip-sevy",
+      "name": "Phillip Sevy",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "astxmen-2024"
+      ]
+    },
+    {
+      "id": "ram-v",
+      "name": "Ram V",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "Venom-2022"
+      ]
+    },
+    {
+      "id": "robert-gill",
+      "name": "Robert Gill",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "gambit-2026"
+      ]
+    },
+    {
+      "id": "roge-antonio",
+      "name": "Rogê Antônio",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "cylcops-2026",
+        "jeangrey-2027"
+      ]
+    },
+    {
+      "id": "roger-stern",
+      "name": "Roger Stern",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "doctorstrange-2025"
+      ]
+    },
+    {
+      "id": "ron-lim",
+      "name": "Ron Lim",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "doctorstrange-2025"
+      ]
+    },
+    {
+      "id": "ryan-north",
+      "name": "Ryan North",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "fantasticfour-2025"
+      ]
+    },
+    {
+      "id": "ryan-stegman",
+      "name": "Ryan Stegman",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "Venom-2018",
+        "kinginblack-2021"
+      ]
+    },
+    {
+      "id": "saladin-ahmed",
+      "name": "Saladin Ahmed",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "daredevil-2023",
+        "wolverine-2024"
+      ]
+    },
+    {
+      "id": "sergio-fernandez-davila",
+      "name": "Sergio Fernandez Davila",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "queeninblackthor-2026",
+        "blackknight-2021"
+      ]
+    },
+    {
+      "id": "sid-kotian",
+      "name": "Sid Kotian",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "Gambit-2022"
+      ]
+    },
+    {
+      "id": "simon-spurrier",
+      "name": "Simon Spurrier",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "blackknight-2021",
+        "nightcrawler-2023"
+      ]
+    },
+    {
+      "id": "stefano-nesi",
+      "name": "Stefano Nesi",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "blackpanther-2026",
+        "blackpanthernamor-2026"
+      ]
+    },
+    {
+      "id": "stephanie-phillips",
+      "name": "Stephanie Phillips",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "blackwidow-2024",
+        "daredevil-2026",
+        "phoenix-2024"
+      ]
+    },
+    {
+      "id": "steve-mcniven",
+      "name": "Steve McNiven",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "civil-war-2006"
+      ]
+    },
+    {
+      "id": "steve-orlando",
+      "name": "Steve Orlando",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "scarletwitch-2025",
+        "scarletwitch-2024",
+        "scarletwitch-2026"
+      ]
+    },
+    {
+      "id": "tom-waltz",
+      "name": "Tom Waltz",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "knull-2026",
+        "queeninblackdld-2026"
+      ]
+    },
+    {
+      "id": "tommaso-bianchi",
+      "name": "Tommaso Bianchi",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "venom-2026"
+      ]
+    },
+    {
+      "id": "valentine-de-landro",
+      "name": "Valentine De Landro",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "milesmorales-2026",
+        "swcaptainamerica-2025"
+      ]
+    },
+    {
+      "id": "valerio-schiti",
+      "name": "Valerio Schiti",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "captainamerica-2025"
+      ]
+    },
+    {
+      "id": "victor-lavalle",
+      "name": "Victor LaValle",
+      "roles": [
+        "Writer"
+      ],
+      "orders": [
+        "blackpanther-2026"
+      ]
+    },
+    {
+      "id": "ze-carlos",
+      "name": "Zé Carlos",
+      "roles": [
+        "Artist"
+      ],
+      "orders": [
+        "queeninblack-2026",
+        "queeninblackdld-2026"
+      ]
+    }
   ]
 }

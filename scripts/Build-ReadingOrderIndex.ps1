@@ -45,6 +45,13 @@ function Resolve-BrowseFile([string] $Path, [string] $Key) {
 
         $entry = [ordered]@{ id = $item.id; name = $item.name }
         if ($item.roles) { $entry.roles = @($item.roles) }
+        if ($item.image) {
+            # "images/venom.jpg" is a file in Browse/; the app loads it from GitHub
+            if ($item.image -notmatch '^https?://' -and -not (Test-Path (Join-Path $root "Browse/$($item.image)"))) {
+                Write-Warning "$Key/$($item.id): no file Browse/$($item.image)"
+            }
+            $entry.image = $item.image
+        }
         $entry.orderIds = @($hits)
         $entry
     }

@@ -1,5 +1,5 @@
 {
-  "about": "Characters and teams to browse reading orders by. match: words found in a reading order's title (whole words, any case). orders: extra reading-order ids to include. exclude: ids to leave out. Edit freely; Build-ReadingOrderIndex.ps1 resolves this into reading-orders.json.",
+  "about": "Characters and teams to browse reading orders by. image: picture URL, or a file in Browse/images (\"images/venom.jpg\"); Add-BrowseImages.ps1 fills it from Metron. match: words found in a reading order's title (whole words, any case). orders: extra reading-order ids to include. exclude: ids to leave out. Edit freely; Build-ReadingOrderIndex.ps1 resolves this into reading-orders.json.",
   "characters": [
     { "id": "avengers",        "name": "Avengers",        "match": ["Avengers"] },
     { "id": "black-cat",       "name": "Black Cat",       "match": ["Black Cat"] },

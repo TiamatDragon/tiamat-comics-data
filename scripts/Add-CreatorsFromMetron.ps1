@@ -12,6 +12,7 @@ param(
     [string[]] $Roles = @('Writer', 'Artist', 'Penciller')
 )
 $root = Split-Path $PSScriptRoot -Parent
+. "$PSScriptRoot/BrowseJson.ps1"
 if (-not $env:GITHUB_ACTIONS) {
     git -C $root pull --rebase --autostash --quiet
 }
@@ -91,5 +92,5 @@ foreach ($o in $todo) {
 }
 
 $sorted = @($creators | Sort-Object name)
-[ordered]@{ about = $data.about; creators = $sorted } | ConvertTo-Json -Depth 5 | Set-Content $path
+Save-BrowseFile -Path $path -About $data.about -Key 'creators' -Items $sorted
 Write-Host "Saved $path ($($sorted.Count) creators, $added new credit(s))"
