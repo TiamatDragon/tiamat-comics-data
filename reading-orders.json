@@ -519,7 +519,7 @@
     {
       "id": "kinginblack-2021",
       "title": "King in Black (2021)",
-      "category": "events",
+      "category": "event",
       "summary": "King in Black Main Event Series.",
       "entries": [
         {
@@ -5371,6 +5371,408 @@
           "label": "X-Men (2024) #44",
           "note": "In stores 2027-01-13"
         }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "avengers",
+      "name": "Avengers",
+      "orderIds": [
+        "avengers-2023",
+        "avengers-2027"
+      ]
+    },
+    {
+      "id": "black-cat",
+      "name": "Black Cat",
+      "orderIds": [
+        "blackcat-2025"
+      ]
+    },
+    {
+      "id": "black-knight",
+      "name": "Black Knight",
+      "orderIds": [
+        "blackknight-2021"
+      ]
+    },
+    {
+      "id": "black-panther",
+      "name": "Black Panther",
+      "orderIds": [
+        "blackpanther-2026",
+        "blackpanthernamor-2026",
+        "blackpanther-2023"
+      ]
+    },
+    {
+      "id": "black-widow",
+      "name": "Black Widow",
+      "orderIds": [
+        "blackwidow-2024",
+        "blackwidowv-2024",
+        "blackwidow-2020"
+      ]
+    },
+    {
+      "id": "captain-america",
+      "name": "Captain America",
+      "orderIds": [
+        "captainamerica-2025",
+        "swcaptainamerica-2025",
+        "civil-war-2006",
+        "civil-war-2006-full"
+      ]
+    },
+    {
+      "id": "captain-marvel",
+      "name": "Captain Marvel",
+      "orderIds": [
+        "captainmarvel-2023"
+      ]
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops",
+      "orderIds": [
+        "cylcops-2026"
+      ]
+    },
+    {
+      "id": "daredevil",
+      "name": "Daredevil",
+      "orderIds": [
+        "daredevil-2023",
+        "daredevil-2026"
+      ]
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "orderIds": [
+        "deadpool-2026"
+      ]
+    },
+    {
+      "id": "doctor-strange",
+      "name": "Doctor Strange",
+      "orderIds": [
+        "doctorstrange-2021",
+        "doctorstrangeofasgard-2025",
+        "doctorstrange-2025",
+        "doctorstrange-2023",
+        "doctorstrange-2026"
+      ]
+    },
+    {
+      "id": "fantastic-four",
+      "name": "Fantastic Four",
+      "orderIds": [
+        "fantasticfour-2025"
+      ]
+    },
+    {
+      "id": "gambit",
+      "name": "Gambit",
+      "orderIds": [
+        "Gambit-2022",
+        "gambit-2026",
+        "Gambit-2012"
+      ]
+    },
+    {
+      "id": "hawkeye",
+      "name": "Hawkeye",
+      "orderIds": [
+        "blackwidow-2024"
+      ]
+    },
+    {
+      "id": "hela",
+      "name": "Hela",
+      "orderIds": [
+        "queeninblackhela-2026"
+      ]
+    },
+    {
+      "id": "hulk",
+      "name": "Hulk",
+      "orderIds": [
+        "immortalhulk-2018",
+        "infernalhulk-2026"
+      ]
+    },
+    {
+      "id": "iron-man",
+      "name": "Iron Man",
+      "orderIds": [
+        "ironman-2026",
+        "civil-war-2006",
+        "civil-war-2006-full"
+      ]
+    },
+    {
+      "id": "jean-grey",
+      "name": "Jean Grey",
+      "orderIds": [
+        "jeangrey-2023",
+        "jeangrey-2027",
+        "phoenix-2024"
+      ]
+    },
+    {
+      "id": "knull",
+      "name": "Knull",
+      "orderIds": [
+        "knull-2026",
+        "kinginblack-2021"
+      ]
+    },
+    {
+      "id": "magneto",
+      "name": "Magneto",
+      "orderIds": [
+        "magneto-2024"
+      ]
+    },
+    {
+      "id": "miles-morales",
+      "name": "Miles Morales",
+      "orderIds": [
+        "milesmorales-2023",
+        "milesmorales-2026"
+      ]
+    },
+    {
+      "id": "moon-knight",
+      "name": "Moon Knight",
+      "orderIds": [
+        "moonknight-2026"
+      ]
+    },
+    {
+      "id": "namor",
+      "name": "Namor",
+      "orderIds": [
+        "blackpanthernamor-2026"
+      ]
+    },
+    {
+      "id": "nightcrawler",
+      "name": "Nightcrawler",
+      "orderIds": [
+        "nightcrawler-2023"
+      ]
+    },
+    {
+      "id": "punisher",
+      "name": "Punisher",
+      "orderIds": [
+        "punisher-2026"
+      ]
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue",
+      "orderIds": [
+        "rogue-2026"
+      ]
+    },
+    {
+      "id": "scarlet-witch",
+      "name": "Scarlet Witch",
+      "orderIds": [
+        "scarletwitch-2025",
+        "scarletwitch-2024",
+        "scarletwitch-2026"
+      ]
+    },
+    {
+      "id": "spider-man",
+      "name": "Spider-Man",
+      "orderIds": [
+        "milesmorales-2023",
+        "milesmorales-2026",
+        "spider-man-2025",
+        "civil-war-2006",
+        "civil-war-2006-full"
+      ]
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "orderIds": [
+        "storm-2026",
+        "storm-2024"
+      ]
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "orderIds": [
+        "queeninblackthor-2026",
+        "thor-2025"
+      ]
+    },
+    {
+      "id": "venom",
+      "name": "Venom",
+      "orderIds": [
+        "queeninblackvu-2026",
+        "venomlp-2022",
+        "venomlp2-2023",
+        "amazingvenom-2026",
+        "Venom-2017",
+        "Venom-2018",
+        "Venom-2022",
+        "venom-2025",
+        "venom-2026",
+        "kinginblack-2021"
+      ]
+    },
+    {
+      "id": "vision",
+      "name": "Vision",
+      "orderIds": [
+        "scarletwitch-2025"
+      ]
+    },
+    {
+      "id": "wolverine",
+      "name": "Wolverine",
+      "orderIds": [
+        "wolverine-2024"
+      ]
+    },
+    {
+      "id": "x-men",
+      "name": "X-Men",
+      "orderIds": [
+        "xmen-2023",
+        "astxmen-2024",
+        "exmen-2023",
+        "xmen-2024"
+      ]
+    }
+  ],
+  "creators": [
+    {
+      "id": "al-ewing",
+      "name": "Al Ewing",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "immortalhulk-2018",
+        "Venom-2022",
+        "magneto-2024"
+      ]
+    },
+    {
+      "id": "donny-cates",
+      "name": "Donny Cates",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "Venom-2018",
+        "kinginblack-2021"
+      ]
+    },
+    {
+      "id": "jed-mackay",
+      "name": "Jed MacKay",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "doctorstrange-2021",
+        "doctorstrange-2023",
+        "avengers-2023",
+        "xmen-2024"
+      ]
+    },
+    {
+      "id": "joe-bennett",
+      "name": "Joe Bennett",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "immortalhulk-2018"
+      ]
+    },
+    {
+      "id": "kelly-thompson",
+      "name": "Kelly Thompson",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "blackwidow-2020"
+      ]
+    },
+    {
+      "id": "kieron-gillen",
+      "name": "Kieron Gillen",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "xmen-2023"
+      ]
+    },
+    {
+      "id": "mark-millar",
+      "name": "Mark Millar",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "civil-war-2006"
+      ]
+    },
+    {
+      "id": "ram-v",
+      "name": "Ram V",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "Venom-2022"
+      ]
+    },
+    {
+      "id": "ryan-stegman",
+      "name": "Ryan Stegman",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "Venom-2018",
+        "kinginblack-2021"
+      ]
+    },
+    {
+      "id": "saladin-ahmed",
+      "name": "Saladin Ahmed",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "daredevil-2023",
+        "wolverine-2024"
+      ]
+    },
+    {
+      "id": "steve-mcniven",
+      "name": "Steve McNiven",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "civil-war-2006"
       ]
     }
   ]
