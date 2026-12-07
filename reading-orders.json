@@ -709,6 +709,39 @@
       ]
     },
     {
+      "id": "blackpanthernamor-2026",
+      "title": "Black Panther / Namor: Doomed (2026)",
+      "category": "limited",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 174337,
+          "label": "Black Panther / Namor: Doomed (2026) #1",
+          "note": "In stores 2026-09-02"
+        },
+        {
+          "metronId": 181797,
+          "label": "Black Panther / Namor: Doomed (2026) #2",
+          "note": "In stores 2026-10-28"
+        },
+        {
+          "metronId": 185214,
+          "label": "Black Panther / Namor: Doomed (2026) #3",
+          "note": "In stores 2026-11-18"
+        },
+        {
+          "metronId": 187655,
+          "label": "Black Panther / Namor: Doomed (2026) #4",
+          "note": "In stores 2026-12-09"
+        },
+        {
+          "metronId": 189252,
+          "label": "Black Panther / Namor: Doomed (2026) #5",
+          "note": "In stores 2027-01-06"
+        }
+      ]
+    },
+    {
       "id": "blackwidow-2024",
       "title": "Black Widow & Hawkeye (2024)",
       "category": "limited",
@@ -1858,6 +1891,64 @@
           "metronId": 190022,
           "label": "Avengers (2027) #3",
           "note": "In stores 2027-01-27"
+        }
+      ]
+    },
+    {
+      "id": "blackpanther-2023",
+      "title": "Black Panther (2023)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 66015,
+          "label": "Black Panther (2023) #1",
+          "note": "In stores 2023-06-14"
+        },
+        {
+          "metronId": 69091,
+          "label": "Black Panther (2023) #2",
+          "note": "In stores 2023-07-19"
+        },
+        {
+          "metronId": 73138,
+          "label": "Black Panther (2023) #3",
+          "note": "In stores 2023-08-23"
+        },
+        {
+          "metronId": 73837,
+          "label": "Black Panther (2023) #4",
+          "note": "In stores 2023-09-06"
+        },
+        {
+          "metronId": 75739,
+          "label": "Black Panther (2023) #5",
+          "note": "In stores 2023-10-04"
+        },
+        {
+          "metronId": 83121,
+          "label": "Black Panther (2023) #6",
+          "note": "In stores 2023-11-15"
+        },
+        {
+          "metronId": 93137,
+          "label": "Black Panther (2023) #7",
+          "note": "In stores 2023-12-27"
+        },
+        {
+          "metronId": 104091,
+          "label": "Black Panther (2023) #8",
+          "note": "In stores 2024-01-17"
+        },
+        {
+          "metronId": 107639,
+          "label": "Black Panther (2023) #9",
+          "note": "In stores 2024-02-14"
+        },
+        {
+          "metronId": 114225,
+          "label": "Black Panther (2023) #10",
+          "note": "In stores 2024-03-20"
         }
       ]
     },
