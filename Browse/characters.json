@@ -7,7 +7,7 @@
     {"id":"black-panther","name":"Black Panther","match":["Black Panther"],"image":"https://static.metron.cloud/media/character/2018/11/14/black-panther.png","metronId":117},
     {"id":"black-widow","name":"Black Widow","match":["Black Widow"],"metronId":118,"image":"https://static.metron.cloud/media/character/2019/07/29/black-widow-romanova.jpg"},
     {"id":"captain-america","name":"Captain America","match":["Captain America"],"orders":["civil-war-2006","civil-war-2006-full"],"image":"https://static.metron.cloud/media/character/2018/11/14/captain-america.jpg","metronId":120},
-    {"id":"captain-marvel","name":"Captain Marvel","match":["Captain Marvel"]},
+    {"id":"captain-marvel","name":"Captain Marvel","match":["Captain Marvel"],"metronId":49962,"image":"https://static.metron.cloud/media/character/2026/10/30/b11fe97016df43398087b3e8d5181052.jpg"},
     {"id":"cyclops","name":"Cyclops","match":["Cyclops"],"image":"https://static.metron.cloud/media/character/2018/11/23/cyclops.jpg","metronId":360},
     {"id":"daredevil","name":"Daredevil","match":["Daredevil"],"image":"https://static.metron.cloud/media/character/2018/12/01/daredevil.jpg","metronId":509},
     {"id":"deadpool","name":"Deadpool","match":["Deadpool"],"image":"https://static.metron.cloud/media/character/2018/11/15/deadpool.jpg","metronId":148},
