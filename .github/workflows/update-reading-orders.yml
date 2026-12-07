@@ -6,7 +6,7 @@ on:
   workflow_dispatch:               # "Run workflow" button
   push:
     branches: [main]
-    paths: ['ReadingOrders/**']    # your own edits: just rebuild reading-orders.json
+    paths: ['ReadingOrders/**', 'Browse/**']    # your own edits: just rebuild reading-orders.json
 
 permissions:
   contents: write
@@ -24,6 +24,14 @@ jobs:
           METRON_USERNAME: ${{ secrets.METRON_USERNAME }}
           METRON_PASSWORD: ${{ secrets.METRON_PASSWORD }}
         run: ./scripts/Update-OngoingSeries.ps1
+
+      - name: Add creators for new reading orders (weekly and manual runs only)
+        if: github.event_name != 'push'
+        shell: pwsh
+        env:
+          METRON_USERNAME: ${{ secrets.METRON_USERNAME }}
+          METRON_PASSWORD: ${{ secrets.METRON_PASSWORD }}
+        run: ./scripts/Add-CreatorsFromMetron.ps1
 
       - name: Rebuild reading-orders.json
         shell: pwsh

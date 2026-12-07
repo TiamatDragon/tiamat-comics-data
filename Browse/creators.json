@@ -1,0 +1,16 @@
+{
+  "about": "Writers and artists to browse reading orders by. orders: reading-order ids they worked on. roles: shown under the name in the app. match works as in characters.json but is rarely needed here. Add-CreatorsFromMetron.ps1 adds creators from Metron; you can also edit by hand.",
+  "creators": [
+    { "id": "al-ewing",       "name": "Al Ewing",       "roles": ["Writer"], "orders": ["immortalhulk-2018", "Venom-2022", "magneto-2024"] },
+    { "id": "donny-cates",    "name": "Donny Cates",    "roles": ["Writer"], "orders": ["Venom-2018", "kinginblack-2021"] },
+    { "id": "jed-mackay",     "name": "Jed MacKay",     "roles": ["Writer"], "orders": ["doctorstrange-2021", "doctorstrange-2023", "avengers-2023", "xmen-2024"] },
+    { "id": "joe-bennett",    "name": "Joe Bennett",    "roles": ["Artist"], "orders": ["immortalhulk-2018"] },
+    { "id": "kelly-thompson", "name": "Kelly Thompson", "roles": ["Writer"], "orders": ["blackwidow-2020"] },
+    { "id": "kieron-gillen",  "name": "Kieron Gillen",  "roles": ["Writer"], "orders": ["xmen-2023"] },
+    { "id": "mark-millar",    "name": "Mark Millar",    "roles": ["Writer"], "orders": ["civil-war-2006"] },
+    { "id": "ram-v",          "name": "Ram V",          "roles": ["Writer"], "orders": ["Venom-2022"] },
+    { "id": "ryan-stegman",   "name": "Ryan Stegman",   "roles": ["Artist"], "orders": ["Venom-2018", "kinginblack-2021"] },
+    { "id": "saladin-ahmed",  "name": "Saladin Ahmed",  "roles": ["Writer"], "orders": ["daredevil-2023", "wolverine-2024"] },
+    { "id": "steve-mcniven",  "name": "Steve McNiven",  "roles": ["Artist"], "orders": ["civil-war-2006"] }
+  ]
+}
