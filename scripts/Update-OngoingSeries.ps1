@@ -22,8 +22,9 @@ $series = @(
     @{ SeriesName = 'Black Cat'; SeriesId = 12746; OrderId = 'blackcat-2025'; Title = 'Black Cat (2025)' }
     @{ SeriesName = 'Scarlet Witch'; SeriesId = 14178; OrderId = 'scarletwitch-2026'; Title = 'Scarlet Witch (2026)' }
     @{ SeriesName = 'X-Men'; SeriesId = 7914; OrderId = 'xmen-2024'; Title = 'X-Men (2024)' }
-    @{ SeriesName = 'X-Orcists'; SeriesID = 17556; OrderId ='xorcists-2027'; Title = 'X-Orcists (2027)' }
-    @{ SeriesName = 'Jean Grey'; SeriesID = 17610; OrderID ='jeangrey-2027'; Title = 'Jean Grey (2027)' }
+    @{ SeriesName = 'X-Orcists'; SeriesID = 17556; OrderId = 'xorcists-2027'; Title = 'X-Orcists (2027)' }
+    @{ SeriesName = 'Jean Grey'; SeriesID = 17610; OrderID = 'jeangrey-2027'; Title = 'Jean Grey (2027)' }
+    @{ SeriesName = 'The Amazing Vemon'; SeriesID = 16692; OrderID = 'amazingvenom-2026'; Title = 'The Amazing Venom (2026)' }
 )
 
 foreach ($s in $series) {
