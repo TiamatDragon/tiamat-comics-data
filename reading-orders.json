@@ -2225,6 +2225,84 @@
       ]
     },
     {
+      "id": "daredevil-2022",
+      "title": "Daredevil (2022)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 50221,
+          "label": "Daredevil (2022) #1",
+          "note": "In stores 2022-07-13"
+        },
+        {
+          "metronId": 50998,
+          "label": "Daredevil (2022) #2",
+          "note": "In stores 2022-08-17"
+        },
+        {
+          "metronId": 51633,
+          "label": "Daredevil (2022) #3",
+          "note": "In stores 2022-09-14"
+        },
+        {
+          "metronId": 52407,
+          "label": "Daredevil (2022) #4",
+          "note": "In stores 2022-10-12"
+        },
+        {
+          "metronId": 52860,
+          "label": "Daredevil (2022) #5",
+          "note": "In stores 2022-11-23"
+        },
+        {
+          "metronId": 53112,
+          "label": "Daredevil (2022) #6",
+          "note": "In stores 2022-12-07"
+        },
+        {
+          "metronId": 54045,
+          "label": "Daredevil (2022) #7",
+          "note": "In stores 2023-01-11"
+        },
+        {
+          "metronId": 54982,
+          "label": "Daredevil (2022) #8",
+          "note": "In stores 2023-02-08"
+        },
+        {
+          "metronId": 58695,
+          "label": "Daredevil (2022) #9",
+          "note": "In stores 2023-03-29"
+        },
+        {
+          "metronId": 61851,
+          "label": "Daredevil (2022) #10",
+          "note": "In stores 2023-04-26"
+        },
+        {
+          "metronId": 63121,
+          "label": "Daredevil (2022) #11",
+          "note": "In stores 2023-05-10"
+        },
+        {
+          "metronId": 65839,
+          "label": "Daredevil (2022) #12",
+          "note": "In stores 2023-06-07"
+        },
+        {
+          "metronId": 68092,
+          "label": "Daredevil (2022) #13",
+          "note": "In stores 2023-07-05"
+        },
+        {
+          "metronId": 72558,
+          "label": "Daredevil (2022) #14",
+          "note": "In stores 2023-08-16"
+        }
+      ]
+    },
+    {
       "id": "daredevil-2023",
       "title": "Daredevil (2023)",
       "category": "ongoing",
@@ -5779,6 +5857,7 @@
       "name": "Daredevil",
       "image": "https://static.metron.cloud/media/character/2018/12/01/daredevil.jpg",
       "orderIds": [
+        "daredevil-2022",
         "daredevil-2023",
         "daredevil-2026"
       ]
