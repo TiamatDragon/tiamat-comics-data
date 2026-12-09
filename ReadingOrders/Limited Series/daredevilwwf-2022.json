@@ -1,0 +1,23 @@
+{
+  "id": "daredevilwwf-2022",
+  "title": "Daredevil: Woman Without Fear (2022)",
+  "category": "limited",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 42305,
+      "label": "Daredevil: Woman Without Fear (2022) #1",
+      "note": "In stores 2022-01-12"
+    },
+    {
+      "metronId": 43068,
+      "label": "Daredevil: Woman Without Fear (2022) #2",
+      "note": "In stores 2022-02-02"
+    },
+    {
+      "metronId": 44134,
+      "label": "Daredevil: Woman Without Fear (2022) #3",
+      "note": "In stores 2022-03-02"
+    }
+  ]
+}
