@@ -4671,7 +4671,7 @@
     },
     {
       "id": "scarletwitch-2023",
-      "title": "Scarlet Wtich (2023)",
+      "title": "Scarlet Witch (2023)",
       "category": "ongoing",
       "summary": "From Metron. Rerun the script to add new issues.",
       "entries": [
@@ -6622,6 +6622,7 @@
       "image": "https://static.metron.cloud/media/character/2018/11/15/scarlet-witch.jpg",
       "orderIds": [
         "scarletwitch-2025",
+        "scarletwitch-2023",
         "scarletwitch-2024",
         "scarletwitch-2026"
       ]
