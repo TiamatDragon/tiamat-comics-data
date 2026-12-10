@@ -3695,6 +3695,114 @@
       ]
     },
     {
+      "id": "ironman-2023",
+      "title": "Invincible Iron Man (2023)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 53280,
+          "label": "Invincible Iron Man (2023) #1",
+          "note": "In stores 2022-12-14"
+        },
+        {
+          "metronId": 54886,
+          "label": "Invincible Iron Man (2023) #2",
+          "note": "In stores 2023-01-18"
+        },
+        {
+          "metronId": 55009,
+          "label": "Invincible Iron Man (2023) #3",
+          "note": "In stores 2023-02-15"
+        },
+        {
+          "metronId": 58697,
+          "label": "Invincible Iron Man (2023) #4",
+          "note": "In stores 2023-03-29"
+        },
+        {
+          "metronId": 61864,
+          "label": "Invincible Iron Man (2023) #5",
+          "note": "In stores 2023-04-26"
+        },
+        {
+          "metronId": 65226,
+          "label": "Invincible Iron Man (2023) #6",
+          "note": "In stores 2023-05-10"
+        },
+        {
+          "metronId": 66498,
+          "label": "Invincible Iron Man (2023) #7",
+          "note": "In stores 2023-06-07"
+        },
+        {
+          "metronId": 71024,
+          "label": "Invincible Iron Man (2023) #8",
+          "note": "In stores 2023-07-26"
+        },
+        {
+          "metronId": 73144,
+          "label": "Invincible Iron Man (2023) #9",
+          "note": "In stores 2023-08-23"
+        },
+        {
+          "metronId": 75473,
+          "label": "Invincible Iron Man (2023) #10",
+          "note": "In stores 2023-09-27"
+        },
+        {
+          "metronId": 76647,
+          "label": "Invincible Iron Man (2023) #11",
+          "note": "In stores 2023-10-18"
+        },
+        {
+          "metronId": 86421,
+          "label": "Invincible Iron Man (2023) #12",
+          "note": "In stores 2023-11-22"
+        },
+        {
+          "metronId": 88782,
+          "label": "Invincible Iron Man (2023) #13",
+          "note": "In stores 2023-12-06"
+        },
+        {
+          "metronId": 104097,
+          "label": "Invincible Iron Man (2023) #14",
+          "note": "In stores 2024-01-17"
+        },
+        {
+          "metronId": 110053,
+          "label": "Invincible Iron Man (2023) #15",
+          "note": "In stores 2024-02-28"
+        },
+        {
+          "metronId": 114228,
+          "label": "Invincible Iron Man (2023) #16",
+          "note": "In stores 2024-03-20"
+        },
+        {
+          "metronId": 115253,
+          "label": "Invincible Iron Man (2023) #17",
+          "note": "In stores 2024-04-10"
+        },
+        {
+          "metronId": 117297,
+          "label": "Invincible Iron Man (2023) #18",
+          "note": "In stores 2024-05-01"
+        },
+        {
+          "metronId": 122313,
+          "label": "Invincible Iron Man (2023) #19",
+          "note": "In stores 2024-06-19"
+        },
+        {
+          "metronId": 125051,
+          "label": "Invincible Iron Man (2023) #20",
+          "note": "In stores 2024-07-17"
+        }
+      ]
+    },
+    {
       "id": "ironman-2024",
       "title": "Iron Man (2024)",
       "category": "ongoing",
@@ -6364,6 +6472,7 @@
       "image": "https://static.metron.cloud/media/character/2018/11/14/iron-man.jpg",
       "orderIds": [
         "ironman-2020",
+        "ironman-2023",
         "ironman-2024",
         "ironman-2026",
         "civil-war-2006",
