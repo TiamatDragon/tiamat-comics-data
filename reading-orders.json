@@ -2273,6 +2273,79 @@
       ]
     },
     {
+      "id": "captainamerica-2022",
+      "title": "Captain America: Sentinel of Liberty (2022)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 49475,
+          "label": "Captain America: Sentinel of Liberty (2022) #1",
+          "note": "In stores 2022-06-15"
+        },
+        {
+          "metronId": 49703,
+          "label": "Captain America: Sentinel of Liberty (2022) #2",
+          "note": "In stores 2022-07-06"
+        },
+        {
+          "metronId": 50985,
+          "label": "Captain America: Sentinel of Liberty (2022) #3",
+          "note": "In stores 2022-08-10"
+        },
+        {
+          "metronId": 51618,
+          "label": "Captain America: Sentinel of Liberty (2022) #4",
+          "note": "In stores 2022-09-07"
+        },
+        {
+          "metronId": 52364,
+          "label": "Captain America: Sentinel of Liberty (2022) #5",
+          "note": "In stores 2022-10-05"
+        },
+        {
+          "metronId": 52858,
+          "label": "Captain America: Sentinel of Liberty (2022) #6",
+          "note": "In stores 2022-11-09"
+        },
+        {
+          "metronId": 53110,
+          "label": "Captain America: Sentinel of Liberty (2022) #7",
+          "note": "In stores 2022-12-07"
+        },
+        {
+          "metronId": 54032,
+          "label": "Captain America: Sentinel of Liberty (2022) #8",
+          "note": "In stores 2023-01-04"
+        },
+        {
+          "metronId": 54942,
+          "label": "Captain America: Sentinel of Liberty (2022) #9",
+          "note": "In stores 2023-02-01"
+        },
+        {
+          "metronId": 56722,
+          "label": "Captain America: Sentinel of Liberty (2022) #10",
+          "note": "In stores 2023-03-01"
+        },
+        {
+          "metronId": 59640,
+          "label": "Captain America: Sentinel of Liberty (2022) #11",
+          "note": "In stores 2023-04-05"
+        },
+        {
+          "metronId": 64458,
+          "label": "Captain America: Sentinel of Liberty (2022) #12",
+          "note": "In stores 2023-05-17"
+        },
+        {
+          "metronId": 65838,
+          "label": "Captain America: Sentinel of Liberty (2022) #13",
+          "note": "In stores 2023-06-07"
+        }
+      ]
+    },
+    {
       "id": "captainamerica-2023",
       "title": "Captain America (2023)",
       "category": "ongoing",
@@ -6673,6 +6746,7 @@
       "image": "https://static.metron.cloud/media/character/2018/11/14/captain-america.jpg",
       "orderIds": [
         "captainamerica-2018",
+        "captainamerica-2022",
         "captainamerica-2023",
         "captainamerica-2025",
         "swcaptainamerica-2025",
