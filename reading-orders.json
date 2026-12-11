@@ -2533,6 +2533,11 @@
           "metronId": 189253,
           "label": "Captain America (2025) #19",
           "note": "In stores 2027-01-06"
+        },
+        {
+          "metronId": 190544,
+          "label": "Captain America (2025) #20",
+          "note": "In stores 2027-02-03"
         }
       ]
     },
@@ -3121,6 +3126,11 @@
           "metronId": 189397,
           "label": "Wade Wilson: Deadpool (2026) #12",
           "note": "In stores 2027-01-13"
+        },
+        {
+          "metronId": 190550,
+          "label": "Wade Wilson: Deadpool (2026) #13",
+          "note": "In stores 2027-02-03"
         }
       ]
     },
@@ -4741,6 +4751,11 @@
           "metronId": 189390,
           "label": "Marc Spector: Moon Knight (2026) #12",
           "note": "In stores 2027-01-13"
+        },
+        {
+          "metronId": 190547,
+          "label": "Marc Spector: Moon Knight (2026) #13",
+          "note": "In stores 2027-02-03"
         }
       ]
     },
@@ -5387,6 +5402,11 @@
           "metronId": 189472,
           "label": "The Amazing Spider-Man (2025) #1008",
           "note": "In stores 2027-01-20"
+        },
+        {
+          "metronId": 190549,
+          "label": "The Amazing Spider-Man (2025) #1009",
+          "note": "In stores 2027-02-03"
         }
       ]
     },
@@ -6768,6 +6788,16 @@
           "metronId": 189399,
           "label": "X-Men (2024) #44",
           "note": "In stores 2027-01-13"
+        },
+        {
+          "metronId": 190409,
+          "label": "X-Men (2024) #45",
+          "note": "In stores 2027-02-03"
+        },
+        {
+          "metronId": 190410,
+          "label": "X-Men (2024) #46",
+          "note": "In stores 2027-02-24"
         }
       ]
     }
@@ -7124,6 +7154,18 @@
       ]
     },
     {
+      "id": "alessandro-cappuccio",
+      "name": "Alessandro Cappuccio",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "moonknight-2021",
+        "moonknightfok-2024",
+        "vmoonknight-2024"
+      ]
+    },
+    {
       "id": "alessandro-miracolo",
       "name": "Alessandro Miracolo",
       "roles": [
@@ -7177,7 +7219,8 @@
       "image": "https://static.metron.cloud/media/creator/2018/11/26/ben-percy.jpeg",
       "orderIds": [
         "deadpool-2026",
-        "punisher-2026"
+        "punisher-2026",
+        "pmoonknight-2024"
       ]
     },
     {
@@ -7201,6 +7244,16 @@
       "image": "https://static.metron.cloud/media/creator/2018/12/27/b-hill.jpg",
       "orderIds": [
         "milesmorales-2026"
+      ]
+    },
+    {
+      "id": "cafu",
+      "name": "CAFU",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "ironman-2020"
       ]
     },
     {
@@ -7235,7 +7288,8 @@
       "image": "https://static.metron.cloud/media/creator/2018/12/02/Carmen_Carnero.jpg",
       "orderIds": [
         "exmen-2023",
-        "ironman-2026"
+        "ironman-2026",
+        "captainamerica-2022"
       ]
     },
     {
@@ -7259,7 +7313,10 @@
       "image": "https://static.metron.cloud/media/creator/2018/12/23/Chip-Zdarsky.jpg",
       "orderIds": [
         "avengers-2027",
-        "captainamerica-2025"
+        "captainamerica-2025",
+        "daredevil-2019",
+        "daredevil-2022",
+        "daredevilwwf-2022"
       ]
     },
     {
@@ -7297,6 +7354,16 @@
       ]
     },
     {
+      "id": "christopher-cantwell",
+      "name": "Christopher Cantwell",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "ironman-2020"
+      ]
+    },
+    {
       "id": "clay-mann",
       "name": "Clay Mann",
       "roles": [
@@ -7316,6 +7383,16 @@
       "image": "https://static.metron.cloud/media/creator/2021/05/24/c-ziglar.jpg",
       "orderIds": [
         "milesmorales-2023"
+      ]
+    },
+    {
+      "id": "collin-kelly",
+      "name": "Collin Kelly",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "captainamerica-2022"
       ]
     },
     {
@@ -7377,6 +7454,16 @@
       ]
     },
     {
+      "id": "emilio-laiso",
+      "name": "Emilio Laiso",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "moonknightfok-2024"
+      ]
+    },
+    {
       "id": "erica-schultz",
       "name": "Erica Schultz",
       "roles": [
@@ -7385,7 +7472,9 @@
       "image": "https://static.metron.cloud/media/creator/2023/07/28/e-schultz.jpg",
       "orderIds": [
         "blackwidowv-2024",
-        "rogue-2026"
+        "rogue-2026",
+        "daredevilwwf-2024",
+        "pmoonknight-2024"
       ]
     },
     {
@@ -7498,6 +7587,16 @@
       ]
     },
     {
+      "id": "gerry-duggan",
+      "name": "Gerry Duggan",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "ironman-2023"
+      ]
+    },
+    {
       "id": "gleb-melnikov",
       "name": "Gleb Melnikov",
       "roles": [
@@ -7583,7 +7682,18 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2019/07/16/straczynski.jpeg",
       "orderIds": [
-        "doctorstrange-2025"
+        "doctorstrange-2025",
+        "captainamerica-2023"
+      ]
+    },
+    {
+      "id": "jackson-lanzing",
+      "name": "Jackson Lanzing",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "captainamerica-2022"
       ]
     },
     {
@@ -7621,7 +7731,20 @@
         "avengers-2023",
         "xmen-2024",
         "jeangrey-2027",
-        "moonknight-2026"
+        "moonknight-2026",
+        "moonknight-2021",
+        "moonknightfok-2024",
+        "vmoonknight-2024"
+      ]
+    },
+    {
+      "id": "jesus-saiz",
+      "name": "Jesús Saiz",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "captainamerica-2023"
       ]
     },
     {
@@ -7643,7 +7766,8 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2018/11/13/joe_kelly.jpg",
       "orderIds": [
-        "spider-man-2025"
+        "spider-man-2025",
+        "moonknightfok-2024"
       ]
     },
     {
@@ -7691,6 +7815,16 @@
       ]
     },
     {
+      "id": "juan-frigeri",
+      "name": "Juan Frigeri",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "ironman-2023"
+      ]
+    },
+    {
       "id": "juanan-ramirez",
       "name": "Juanan Ramírez",
       "roles": [
@@ -7700,6 +7834,16 @@
       "orderIds": [
         "knull-2026",
         "queeninblackvu-2026"
+      ]
+    },
+    {
+      "id": "julius-ohta",
+      "name": "Julius Ohta",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "ironman-2024"
       ]
     },
     {
@@ -7743,6 +7887,16 @@
       "image": "https://static.metron.cloud/media/creator/2018/12/21/lee-garbett.jpg",
       "orderIds": [
         "daredevil-2026"
+      ]
+    },
+    {
+      "id": "leinil-francis-yu",
+      "name": "Leinil Francis Yu",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "captainamerica-2018"
       ]
     },
     {
@@ -7810,6 +7964,16 @@
       ]
     },
     {
+      "id": "manuel-garcia",
+      "name": "Manuel Garcia",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "pmoonknight-2024"
+      ]
+    },
+    {
       "id": "marco-checchetto",
       "name": "Marco Checchetto",
       "roles": [
@@ -7817,7 +7981,9 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2018/11/11/marco-checchetto.jpg",
       "orderIds": [
-        "avengers-2027"
+        "avengers-2027",
+        "daredevil-2019",
+        "daredevil-2022"
       ]
     },
     {
@@ -7840,6 +8006,16 @@
       "image": "https://static.metron.cloud/media/creator/2026/03/09/2271596-mike_costa.jpg",
       "orderIds": [
         "Venom-2017"
+      ]
+    },
+    {
+      "id": "mike-dowling",
+      "name": "Mike Dowling",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "daredevilwwf-2024"
       ]
     },
     {
@@ -7952,6 +8128,26 @@
       ]
     },
     {
+      "id": "r-b-silva",
+      "name": "R. B. Silva",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "swcaptainamerica-2022"
+      ]
+    },
+    {
+      "id": "rafael-de-latorre",
+      "name": "Rafael de Latorre",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "daredevilwwf-2022"
+      ]
+    },
+    {
       "id": "ram-v",
       "name": "Ram V",
       "roles": [
@@ -7970,6 +8166,16 @@
       ],
       "orderIds": [
         "gambit-2026"
+      ]
+    },
+    {
+      "id": "rod-reis",
+      "name": "Rod Reis",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "pmoonknight-2024"
       ]
     },
     {
@@ -8042,6 +8248,16 @@
       ]
     },
     {
+      "id": "sara-pichelli",
+      "name": "Sara Pichelli",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "scarletwitch-2023"
+      ]
+    },
+    {
       "id": "sergio-fernandez-davila",
       "name": "Sergio Fernandez Davila",
       "roles": [
@@ -8074,6 +8290,16 @@
       "orderIds": [
         "blackknight-2021",
         "nightcrawler-2023"
+      ]
+    },
+    {
+      "id": "spencer-ackerman",
+      "name": "Spencer Ackerman",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "ironman-2024"
       ]
     },
     {
@@ -8121,7 +8347,28 @@
       "orderIds": [
         "scarletwitch-2025",
         "scarletwitch-2024",
-        "scarletwitch-2026"
+        "scarletwitch-2026",
+        "scarletwitch-2023"
+      ]
+    },
+    {
+      "id": "ta-nehisi-coates",
+      "name": "Ta-Nehisi Coates",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "captainamerica-2018"
+      ]
+    },
+    {
+      "id": "tochi-onyebuchi",
+      "name": "Tochi Onyebuchi",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "swcaptainamerica-2022"
       ]
     },
     {
