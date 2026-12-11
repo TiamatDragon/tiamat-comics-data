@@ -5459,6 +5459,84 @@
       ]
     },
     {
+      "id": "swcaptainamerica-2022",
+      "title": "Captain America: Symbol of Truth (2022)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 47345,
+          "label": "Captain America: Symbol of Truth (2022) #1",
+          "note": "In stores 2022-05-11"
+        },
+        {
+          "metronId": 48787,
+          "label": "Captain America: Symbol of Truth (2022) #2",
+          "note": "In stores 2022-06-29"
+        },
+        {
+          "metronId": 50235,
+          "label": "Captain America: Symbol of Truth (2022) #3",
+          "note": "In stores 2022-07-27"
+        },
+        {
+          "metronId": 51375,
+          "label": "Captain America: Symbol of Truth (2022) #4",
+          "note": "In stores 2022-08-24"
+        },
+        {
+          "metronId": 51670,
+          "label": "Captain America: Symbol of Truth (2022) #5",
+          "note": "In stores 2022-09-28"
+        },
+        {
+          "metronId": 52435,
+          "label": "Captain America: Symbol of Truth (2022) #6",
+          "note": "In stores 2022-10-19"
+        },
+        {
+          "metronId": 52954,
+          "label": "Captain America: Symbol of Truth (2022) #7",
+          "note": "In stores 2022-11-30"
+        },
+        {
+          "metronId": 53500,
+          "label": "Captain America: Symbol of Truth (2022) #8",
+          "note": "In stores 2022-12-28"
+        },
+        {
+          "metronId": 54043,
+          "label": "Captain America: Symbol of Truth (2022) #9",
+          "note": "In stores 2023-01-11"
+        },
+        {
+          "metronId": 54981,
+          "label": "Captain America: Symbol of Truth (2022) #10",
+          "note": "In stores 2023-02-08"
+        },
+        {
+          "metronId": 57318,
+          "label": "Captain America: Symbol of Truth (2022) #11",
+          "note": "In stores 2023-03-15"
+        },
+        {
+          "metronId": 61849,
+          "label": "Captain America: Symbol of Truth (2022) #12",
+          "note": "In stores 2023-04-26"
+        },
+        {
+          "metronId": 65691,
+          "label": "Captain America: Symbol of Truth (2022) #13",
+          "note": "In stores 2023-05-31"
+        },
+        {
+          "metronId": 67070,
+          "label": "Captain America: Symbol of Truth (2022) #14",
+          "note": "In stores 2023-06-28"
+        }
+      ]
+    },
+    {
       "id": "swcaptainamerica-2025",
       "title": "Sam Wilson: Captain America (2025)",
       "category": "ongoing",
@@ -6749,6 +6827,7 @@
         "captainamerica-2022",
         "captainamerica-2023",
         "captainamerica-2025",
+        "swcaptainamerica-2022",
         "swcaptainamerica-2025",
         "civil-war-2006",
         "civil-war-2006-full"
