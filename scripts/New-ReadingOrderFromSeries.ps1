@@ -10,7 +10,7 @@ param(
     [int]    $YearBegan,
     [ValidateSet('ongoing', 'limited', 'oneShot')] [string] $Category
 )
-if (-not $env:GITHUB_ACTIONS) {
+if (-not $env:GITHUB_ACTIONS -and -not $env:SKIP_GIT_PULL) {
     git -C (Split-Path $PSScriptRoot -Parent) pull --rebase --autostash --quiet
 }
 
