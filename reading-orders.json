@@ -5590,6 +5590,189 @@
       ]
     },
     {
+      "id": "thor-2020",
+      "title": "Thor (2020)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 8260,
+          "label": "Thor (2020) #1",
+          "note": "In stores 2020-01-01"
+        },
+        {
+          "metronId": 8865,
+          "label": "Thor (2020) #2",
+          "note": "In stores 2020-01-29"
+        },
+        {
+          "metronId": 9408,
+          "label": "Thor (2020) #3",
+          "note": "In stores 2020-02-12"
+        },
+        {
+          "metronId": 10104,
+          "label": "Thor (2020) #4",
+          "note": "In stores 2020-03-11"
+        },
+        {
+          "metronId": 14394,
+          "label": "Thor (2020) #5",
+          "note": "In stores 2020-06-24"
+        },
+        {
+          "metronId": 16252,
+          "label": "Thor (2020) #6",
+          "note": "In stores 2020-08-19"
+        },
+        {
+          "metronId": 16998,
+          "label": "Thor (2020) #7",
+          "note": "In stores 2020-09-16"
+        },
+        {
+          "metronId": 17425,
+          "label": "Thor (2020) #8",
+          "note": "In stores 2020-10-07"
+        },
+        {
+          "metronId": 18331,
+          "label": "Thor (2020) #9",
+          "note": "In stores 2020-11-04"
+        },
+        {
+          "metronId": 19781,
+          "label": "Thor (2020) #10",
+          "note": "In stores 2020-12-02"
+        },
+        {
+          "metronId": 22257,
+          "label": "Thor (2020) #11",
+          "note": "In stores 2021-01-06"
+        },
+        {
+          "metronId": 25235,
+          "label": "Thor (2020) #12",
+          "note": "In stores 2021-02-17"
+        },
+        {
+          "metronId": 27002,
+          "label": "Thor (2020) #13",
+          "note": "In stores 2021-03-17"
+        },
+        {
+          "metronId": 28822,
+          "label": "Thor (2020) #14",
+          "note": "In stores 2021-04-14"
+        },
+        {
+          "metronId": 33813,
+          "label": "Thor (2020) #15",
+          "note": "In stores 2021-07-14"
+        },
+        {
+          "metronId": 36813,
+          "label": "Thor (2020) #16",
+          "note": "In stores 2021-08-25"
+        },
+        {
+          "metronId": 38591,
+          "label": "Thor (2020) #17",
+          "note": "In stores 2021-09-29"
+        },
+        {
+          "metronId": 39489,
+          "label": "Thor (2020) #18",
+          "note": "In stores 2021-10-20"
+        },
+        {
+          "metronId": 40300,
+          "label": "Thor (2020) #19",
+          "note": "In stores 2021-11-24"
+        },
+        {
+          "metronId": 42150,
+          "label": "Thor (2020) #20",
+          "note": "In stores 2022-01-05"
+        },
+        {
+          "metronId": 42931,
+          "label": "Thor (2020) #21",
+          "note": "In stores 2022-01-26"
+        },
+        {
+          "metronId": 43543,
+          "label": "Thor (2020) #22",
+          "note": "In stores 2022-02-16"
+        },
+        {
+          "metronId": 44168,
+          "label": "Thor (2020) #23",
+          "note": "In stores 2022-03-09"
+        },
+        {
+          "metronId": 45319,
+          "label": "Thor (2020) #24",
+          "note": "In stores 2022-04-27"
+        },
+        {
+          "metronId": 47357,
+          "label": "Thor (2020) #25",
+          "note": "In stores 2022-05-18"
+        },
+        {
+          "metronId": 47850,
+          "label": "Thor (2020) #26",
+          "note": "In stores 2022-06-08"
+        },
+        {
+          "metronId": 51683,
+          "label": "Thor (2020) #27",
+          "note": "In stores 2022-09-28"
+        },
+        {
+          "metronId": 52445,
+          "label": "Thor (2020) #28",
+          "note": "In stores 2022-10-19"
+        },
+        {
+          "metronId": 53123,
+          "label": "Thor (2020) #29",
+          "note": "In stores 2022-12-07"
+        },
+        {
+          "metronId": 54787,
+          "label": "Thor (2020) #30",
+          "note": "In stores 2023-01-25"
+        },
+        {
+          "metronId": 55029,
+          "label": "Thor (2020) #31",
+          "note": "In stores 2023-02-22"
+        },
+        {
+          "metronId": 58696,
+          "label": "Thor (2020) #32",
+          "note": "In stores 2023-03-29"
+        },
+        {
+          "metronId": 61862,
+          "label": "Thor (2020) #33",
+          "note": "In stores 2023-04-26"
+        },
+        {
+          "metronId": 65066,
+          "label": "Thor (2020) #34",
+          "note": "In stores 2023-05-24"
+        },
+        {
+          "metronId": 67081,
+          "label": "Thor (2020) #35",
+          "note": "In stores 2023-06-28"
+        }
+      ]
+    },
+    {
       "id": "thor-2023",
       "title": "The Immortal Thor (2023)",
       "category": "ongoing",
@@ -7217,6 +7400,7 @@
       "image": "https://static.metron.cloud/media/character/2025/09/12/e263d209295847f58b722b05c58d3c3f.jpg",
       "orderIds": [
         "queeninblackthor-2026",
+        "thor-2020",
         "thor-2023",
         "thor-2025"
       ]
