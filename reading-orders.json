@@ -7478,6 +7478,7 @@
     {
       "id": "storm",
       "name": "Storm",
+      "image": "https://batcave.biz/uploads/characters/206.webp",
       "orderIds": [
         "storm-2026",
         "storm-2024"
