@@ -923,7 +923,7 @@
       "id": "Gambit-2022",
       "title": "Gambit (2022)",
       "category": "limited",
-      "summary": "From Metron. Rerun the script to add new issues.",
+      "summary": "Limited Series Gambit (2022).",
       "entries": [
         {
           "metronId": 50236,
@@ -7447,7 +7447,7 @@
     {
       "id": "rogue",
       "name": "Rogue",
-      "image": "https://static.metron.cloud/media/character/2018/12/07/rogue.jpg",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/b/bb/Uncanny_X-Men_Vol_6_34_Rogue_Virgin_Variant.jpg/revision/latest?cb=20260824062624",
       "orderIds": [
         "rogue-2026"
       ]
