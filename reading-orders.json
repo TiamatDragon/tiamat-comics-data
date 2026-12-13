@@ -1193,6 +1193,74 @@
       ]
     },
     {
+      "id": "punisher-2022",
+      "title": "Punisher (2022)",
+      "category": "limited",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 44294,
+          "label": "Punisher (2022) #1",
+          "note": "In stores 2022-03-09"
+        },
+        {
+          "metronId": 47278,
+          "label": "Punisher (2022) #2",
+          "note": "In stores 2022-04-27"
+        },
+        {
+          "metronId": 47704,
+          "label": "Punisher (2022) #3",
+          "note": "In stores 2022-05-25"
+        },
+        {
+          "metronId": 49758,
+          "label": "Punisher (2022) #4",
+          "note": "In stores 2022-07-13"
+        },
+        {
+          "metronId": 50992,
+          "label": "Punisher (2022) #5",
+          "note": "In stores 2022-08-10"
+        },
+        {
+          "metronId": 51625,
+          "label": "Punisher (2022) #6",
+          "note": "In stores 2022-09-07"
+        },
+        {
+          "metronId": 52848,
+          "label": "Punisher (2022) #7",
+          "note": "In stores 2022-11-02"
+        },
+        {
+          "metronId": 53119,
+          "label": "Punisher (2022) #8",
+          "note": "In stores 2022-12-07"
+        },
+        {
+          "metronId": 54377,
+          "label": "Punisher (2022) #9",
+          "note": "In stores 2023-01-18"
+        },
+        {
+          "metronId": 57329,
+          "label": "Punisher (2022) #10",
+          "note": "In stores 2023-03-22"
+        },
+        {
+          "metronId": 60705,
+          "label": "Punisher (2022) #11",
+          "note": "In stores 2023-04-19"
+        },
+        {
+          "metronId": 65697,
+          "label": "Punisher (2022) #12",
+          "note": "In stores 2023-05-31"
+        }
+      ]
+    },
+    {
       "id": "punisher-2024",
       "title": "Punisher (2024)",
       "category": "limited",
@@ -7469,6 +7537,7 @@
       "name": "Punisher",
       "image": "https://static.metron.cloud/media/character/2018/12/08/punisher.jpg",
       "orderIds": [
+        "punisher-2022",
         "punisher-2024",
         "punisher-2026"
       ]
