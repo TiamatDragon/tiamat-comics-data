@@ -1,0 +1,28 @@
+{
+  "id": "msmarvel-2024",
+  "title": "Ms. Marvel: Mutant Menace (2024)",
+  "category": "limited",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 111925,
+      "label": "Ms. Marvel: Mutant Menace (2024) #1",
+      "note": "In stores 2024-03-06"
+    },
+    {
+      "metronId": 115254,
+      "label": "Ms. Marvel: Mutant Menace (2024) #2",
+      "note": "In stores 2024-04-10"
+    },
+    {
+      "metronId": 117804,
+      "label": "Ms. Marvel: Mutant Menace (2024) #3",
+      "note": "In stores 2024-05-15"
+    },
+    {
+      "metronId": 120347,
+      "label": "Ms. Marvel: Mutant Menace (2024) #4",
+      "note": "In stores 2024-06-05"
+    }
+  ]
+}

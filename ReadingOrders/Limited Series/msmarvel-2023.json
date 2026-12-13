@@ -1,0 +1,28 @@
+{
+  "id": "msmarvel-2023",
+  "title": "Ms. Marvel: The New Mutant (2023)",
+  "category": "limited",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 73163,
+      "label": "Ms. Marvel: The New Mutant (2023) #1",
+      "note": "In stores 2023-08-30"
+    },
+    {
+      "metronId": 75477,
+      "label": "Ms. Marvel: The New Mutant (2023) #2",
+      "note": "In stores 2023-09-27"
+    },
+    {
+      "metronId": 75478,
+      "label": "Ms. Marvel: The New Mutant (2023) #3",
+      "note": "In stores 2023-10-25"
+    },
+    {
+      "metronId": 86671,
+      "label": "Ms. Marvel: The New Mutant (2023) #4",
+      "note": "In stores 2023-11-29"
+    }
+  ]
+}
