@@ -1,0 +1,28 @@
+{
+  "id": "punisher-2024",
+  "title": "Punisher (2024)",
+  "category": "limited",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 78901,
+      "label": "Punisher (2024) #1",
+      "note": "In stores 2023-11-08"
+    },
+    {
+      "metronId": 90693,
+      "label": "Punisher (2024) #2",
+      "note": "In stores 2023-12-13"
+    },
+    {
+      "metronId": 104109,
+      "label": "Punisher (2024) #3",
+      "note": "In stores 2024-01-24"
+    },
+    {
+      "metronId": 110056,
+      "label": "Punisher (2024) #4",
+      "note": "In stores 2024-02-28"
+    }
+  ]
+}
