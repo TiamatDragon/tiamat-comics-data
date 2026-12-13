@@ -23,6 +23,7 @@
     {"id":"magneto","name":"Magneto","match":["Magneto"],"image":"https://static.metron.cloud/media/character/2018/12/27/magneto.jpg","metronId":1012},
     {"id":"miles-morales","name":"Miles Morales","match":["Miles Morales"],"image":"https://hips.hearstapps.com/hmg-prod/images/miles-morales-spider-man-6477b84465fbf.jpeg?crop=1.00xw:0.326xh;0,0.343xh"},
     {"id":"moon-knight","name":"Moon Knight","match":["Moon Knight"],"image":"https://static.metron.cloud/media/character/2018/11/15/moon-knight.jpg","metronId":150},
+    {"id":"ms-marvel","name":"Ms. Marvel","match":["Ms. Marvel"],"image":"https://static.wikia.nocookie.net/marveldatabase/images/3/3f/NYX_Vol_2_3_Ms._Marvel_Virgin_Variant.jpg/revision/latest?cb=20240926194350"},
     {"id":"namor","name":"Namor","match":["Namor"],"image":"https://static.metron.cloud/media/character/2018/11/15/namor.jpg","metronId":132},
     {"id":"nightcrawler","name":"Nightcrawler","match":["Nightcrawler","Nightcrawlers"],"image":"https://static.metron.cloud/media/character/2018/12/14/nightcrawler.jpg","metronId":773},
     {"id":"punisher","name":"Punisher","match":["Punisher"],"image":"https://static.metron.cloud/media/character/2018/12/08/punisher.jpg","metronId":644},
