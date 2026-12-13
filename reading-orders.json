@@ -1142,6 +1142,62 @@
       ]
     },
     {
+      "id": "msmarvel-2023",
+      "title": "Ms. Marvel: The New Mutant (2023)",
+      "category": "limited",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 73163,
+          "label": "Ms. Marvel: The New Mutant (2023) #1",
+          "note": "In stores 2023-08-30"
+        },
+        {
+          "metronId": 75477,
+          "label": "Ms. Marvel: The New Mutant (2023) #2",
+          "note": "In stores 2023-09-27"
+        },
+        {
+          "metronId": 75478,
+          "label": "Ms. Marvel: The New Mutant (2023) #3",
+          "note": "In stores 2023-10-25"
+        },
+        {
+          "metronId": 86671,
+          "label": "Ms. Marvel: The New Mutant (2023) #4",
+          "note": "In stores 2023-11-29"
+        }
+      ]
+    },
+    {
+      "id": "msmarvel-2024",
+      "title": "Ms. Marvel: Mutant Menace (2024)",
+      "category": "limited",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 111925,
+          "label": "Ms. Marvel: Mutant Menace (2024) #1",
+          "note": "In stores 2024-03-06"
+        },
+        {
+          "metronId": 115254,
+          "label": "Ms. Marvel: Mutant Menace (2024) #2",
+          "note": "In stores 2024-04-10"
+        },
+        {
+          "metronId": 117804,
+          "label": "Ms. Marvel: Mutant Menace (2024) #3",
+          "note": "In stores 2024-05-15"
+        },
+        {
+          "metronId": 120347,
+          "label": "Ms. Marvel: Mutant Menace (2024) #4",
+          "note": "In stores 2024-06-05"
+        }
+      ]
+    },
+    {
       "id": "nightcrawler-2023",
       "title": "Nightcrawlers (2023)",
       "category": "limited",
@@ -5241,6 +5297,104 @@
           "metronId": 49106,
           "label": "Ms. Marvel (2015) #38",
           "note": "In stores 2019-02-13"
+        }
+      ]
+    },
+    {
+      "id": "msmarvel-2019",
+      "title": "Ms. Marvel (2019)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 49112,
+          "label": "Magnificent Ms. Marvel (2019) #1",
+          "note": "In stores 2019-03-13"
+        },
+        {
+          "metronId": 49113,
+          "label": "Magnificent Ms. Marvel (2019) #2",
+          "note": "In stores 2019-04-17"
+        },
+        {
+          "metronId": 49114,
+          "label": "Magnificent Ms. Marvel (2019) #3",
+          "note": "In stores 2019-05-29"
+        },
+        {
+          "metronId": 49115,
+          "label": "Magnificent Ms. Marvel (2019) #4",
+          "note": "In stores 2019-06-26"
+        },
+        {
+          "metronId": 49116,
+          "label": "Magnificent Ms. Marvel (2019) #5",
+          "note": "In stores 2019-07-24"
+        },
+        {
+          "metronId": 49117,
+          "label": "Magnificent Ms. Marvel (2019) #6",
+          "note": "In stores 2019-08-21"
+        },
+        {
+          "metronId": 49118,
+          "label": "Magnificent Ms. Marvel (2019) #7",
+          "note": "In stores 2019-09-18"
+        },
+        {
+          "metronId": 49119,
+          "label": "Magnificent Ms. Marvel (2019) #8",
+          "note": "In stores 2019-10-09"
+        },
+        {
+          "metronId": 49120,
+          "label": "Magnificent Ms. Marvel (2019) #9",
+          "note": "In stores 2019-11-06"
+        },
+        {
+          "metronId": 49121,
+          "label": "Magnificent Ms. Marvel (2019) #10",
+          "note": "In stores 2019-12-04"
+        },
+        {
+          "metronId": 49122,
+          "label": "Magnificent Ms. Marvel (2019) #11",
+          "note": "In stores 2020-01-08"
+        },
+        {
+          "metronId": 49123,
+          "label": "Magnificent Ms. Marvel (2019) #12",
+          "note": "In stores 2020-02-05"
+        },
+        {
+          "metronId": 49124,
+          "label": "Magnificent Ms. Marvel (2019) #13",
+          "note": "In stores 2020-03-04"
+        },
+        {
+          "metronId": 49125,
+          "label": "Magnificent Ms. Marvel (2019) #14",
+          "note": "In stores 2020-09-09"
+        },
+        {
+          "metronId": 49126,
+          "label": "Magnificent Ms. Marvel (2019) #15",
+          "note": "In stores 2020-10-07"
+        },
+        {
+          "metronId": 49127,
+          "label": "Magnificent Ms. Marvel (2019) #16",
+          "note": "In stores 2020-11-11"
+        },
+        {
+          "metronId": 49128,
+          "label": "Magnificent Ms. Marvel (2019) #17",
+          "note": "In stores 2020-12-16"
+        },
+        {
+          "metronId": 49129,
+          "label": "Magnificent Ms. Marvel (2019) #18",
+          "note": "In stores 2021-02-24"
         }
       ]
     },
