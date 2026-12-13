@@ -7972,6 +7972,18 @@
       ]
     },
     {
+      "id": "ms-marvel",
+      "name": "Ms. Marvel",
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/3/3f/NYX_Vol_2_3_Ms._Marvel_Virgin_Variant.jpg/revision/latest?cb=20240926194350",
+      "orderIds": [
+        "msmarvel-2023",
+        "msmarvel-2024",
+        "msmarvel-2014",
+        "msmarvel-2015",
+        "msmarvel-2019"
+      ]
+    },
+    {
       "id": "namor",
       "name": "Namor",
       "image": "https://static.metron.cloud/media/character/2018/11/15/namor.jpg",
