@@ -8108,6 +8108,17 @@
       ]
     },
     {
+      "id": "hellcat",
+      "name": "Hellcat",
+      "image": "https://www.superherodb.com/pictures2/portraits/10/050/79.jpg?v=1655556181",
+      "orderIds": [
+        "hellcat-2008",
+        "hellcat-2023",
+        "hellcat-2022",
+        "hellcat-2016"
+      ]
+    },
+    {
       "id": "hulk",
       "name": "Hulk",
       "image": "https://static.metron.cloud/media/character/2018/11/14/hulk.jpg",
