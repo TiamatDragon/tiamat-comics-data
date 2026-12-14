@@ -2,6 +2,7 @@
   "about": "Characters and teams to browse reading orders by. image: picture URL, or a file in Browse/images (\"images/venom.jpg\"); Add-BrowseImages.ps1 fills it from Metron. match: words found in a reading order's title (whole words, any case). orders: extra reading-order ids to include. exclude: ids to leave out. Edit freely; Build-ReadingOrderIndex.ps1 resolves this into reading-orders.json.",
   "characters": [
     {"id":"avengers","name":"Avengers","match":["Avengers"],"image":"https://static.metron.cloud/media/team/2018/11/14/avengers.png","metronId":12,"metronType":"team"},
+    {"id":"betsy-braddock","name":"Betsy Braddock","match":["Betsy Braddock"],"image":"https://i.pinimg.com/736x/6a/e2/76/6ae27654b8df248abd6f432f6b3908e1.jpg"},
     {"id":"black-cat","name":"Black Cat","match":["Black Cat"],"image":"https://static.metron.cloud/media/character/2018/11/30/black-cat.jpg","metronId":473},
     {"id":"black-knight","name":"Black Knight","match":["Black Knight"],"image":"https://i.redd.it/z937tb4udjwh1.jpg","metronId":13103},
     {"id":"black-panther","name":"Black Panther","match":["Black Panther"],"image":"https://static.metron.cloud/media/character/2018/11/14/black-panther.png","metronId":117},
