@@ -1,0 +1,33 @@
+{
+  "id": "blackknight-2016",
+  "title": "Black Knight (2016)",
+  "category": "ongoing",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 43797,
+      "label": "Black Knight (2016) #1",
+      "note": "In stores 2015-11-18"
+    },
+    {
+      "metronId": 43798,
+      "label": "Black Knight (2016) #2",
+      "note": "In stores 2015-12-09"
+    },
+    {
+      "metronId": 43799,
+      "label": "Black Knight (2016) #3",
+      "note": "In stores 2016-01-13"
+    },
+    {
+      "metronId": 43800,
+      "label": "Black Knight (2016) #4",
+      "note": "In stores 2016-02-10"
+    },
+    {
+      "metronId": 43801,
+      "label": "Black Knight (2016) #5",
+      "note": "In stores 2016-03-09"
+    }
+  ]
+}
