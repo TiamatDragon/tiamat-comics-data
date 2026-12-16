@@ -6200,6 +6200,29 @@
       ]
     },
     {
+      "id": "spiderwoman-2027",
+      "title": "Spider-Woman (2027)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 183486,
+          "label": "Spider-Woman (2027) #1",
+          "note": "In stores 2026-11-04"
+        },
+        {
+          "metronId": 187774,
+          "label": "Spider-Woman (2027) #2",
+          "note": "In stores 2026-12-16"
+        },
+        {
+          "metronId": 190028,
+          "label": "Spider-Woman (2027) #3",
+          "note": "In stores 2027-01-27"
+        }
+      ]
+    },
+    {
       "id": "storm-2024",
       "title": "Storm (2024)",
       "category": "ongoing",
