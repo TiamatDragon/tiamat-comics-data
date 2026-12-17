@@ -14,6 +14,7 @@
     {"id":"deadpool","name":"Deadpool","match":["Deadpool"],"image":"https://static.metron.cloud/media/character/2018/11/15/deadpool.jpg","metronId":148},
     {"id":"doctor-strange","name":"Doctor Strange","match":["Doctor Strange"],"image":"https://static.metron.cloud/media/character/2018/11/14/doctor-strange.jpg","metronId":122},
     {"id":"fantastic-four","name":"Fantastic Four","match":["Fantastic Four"],"image":"https://static.metron.cloud/media/team/2018/11/15/ff.jpg","metronId":13,"metronType":"team"},
+    {"id":"firestar","name":"Firestar","match":["Firestar"],"image":"https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/702465846_945474691877008_3977006756995818041_n.jpg?stp=dst-jpg_tt6&cstp=mx960x1200&ctp=s960x1200&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=xAPtgt1Ou8IQ7kNvwFsLKuO&_nc_oc=Adp6i2SJK_iwRBx05dnN2vWIWEUXkg13BXTN1jHOwqTWCjN8oyTOnTEZQbLTqo6clVk&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=h8Ty309iug0hYcaaWGdONg&_nc_ss=7a389&oh=00_AQXX9Tsm5nfILg_KbDRSTHFeehOMRCDi-dKbJgyCLdrOaA&oe=6B29E979","metronId":122},
     {"id":"gambit","name":"Gambit","match":["Gambit"],"image":"https://static.metron.cloud/media/character/2018/12/07/dambit.jpg","metronId":596},
     {"id":"hawkeye","name":"Hawkeye","match":["Hawkeye"],"image":"https://static.metron.cloud/media/character/2018/11/14/hawkeye.jpg","metronId":127},
     {"id":"hela","name":"Hela","match":["Hela"],"image":"https://static.metron.cloud/media/character/2018/12/22/hela.jpg","metronId":897},
