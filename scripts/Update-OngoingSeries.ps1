@@ -25,6 +25,7 @@ $series = @(
     @{ SeriesName = 'X-Orcists'; SeriesId = 17556; OrderId = 'xorcists-2027'; Title = 'X-Orcists (2027)' }
     @{ SeriesName = 'Jean Grey'; SeriesId = 17610; OrderId = 'jeangrey-2027'; Title = 'Jean Grey (2027)' }
     @{ SeriesName = 'The Amazing Venom'; SeriesId = 16692; OrderId = 'amazingvenom-2026'; Title = 'The Amazing Venom (2026)' }
+    @{ SeriesName = 'Jessica Jones'; SeriesId = 17878; OrderId = 'jessicajones-2027'; Title = 'Jessica Jones: Alias (2027)' }
 )
 
 # Log in and pull once up front, so the per-series script doesn't ask every time
