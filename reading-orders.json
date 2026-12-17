@@ -8976,6 +8976,27 @@
   ],
   "creators": [
     {
+      "id": "adam-gorham",
+      "name": "Adam Gorham",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "msmarvel-2023"
+      ]
+    },
+    {
+      "id": "adrian-alphona",
+      "name": "Adrian Alphona",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "msmarvel-2014",
+        "msmarvel-2015"
+      ]
+    },
+    {
       "id": "al-ewing",
       "name": "Al Ewing",
       "roles": [
@@ -8992,7 +9013,8 @@
         "queeninblack-2026",
         "queeninblackdld-2026",
         "thor-2025",
-        "venom-2025"
+        "venom-2025",
+        "thor-2023"
       ]
     },
     {
@@ -9018,6 +9040,16 @@
       ]
     },
     {
+      "id": "alex-lins",
+      "name": "Alex Lins",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "hellcat-2023"
+      ]
+    },
+    {
       "id": "alex-paknadel",
       "name": "Alex Paknadel",
       "roles": [
@@ -9038,6 +9070,16 @@
       "image": "https://static.metron.cloud/media/creator/2021/05/11/a-wong.jpg",
       "orderIds": [
         "captainmarvel-2023"
+      ]
+    },
+    {
+      "id": "andrea-broccardo",
+      "name": "Andrea Broccardo",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "spiderwoman-2027"
       ]
     },
     {
@@ -9078,6 +9120,26 @@
       ]
     },
     {
+      "id": "brian-michael-bendis",
+      "name": "Brian Michael Bendis",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "jessicajones-2016"
+      ]
+    },
+    {
+      "id": "brittney-williams",
+      "name": "Brittney Williams",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "hellcat-2016"
+      ]
+    },
+    {
       "id": "bryan-hill",
       "name": "Bryan Hill",
       "roles": [
@@ -9106,7 +9168,8 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2023/08/20/carols-gomez.jpg",
       "orderIds": [
-        "venom-2025"
+        "venom-2025",
+        "msmarvel-2023"
       ]
     },
     {
@@ -9122,6 +9185,16 @@
       ]
     },
     {
+      "id": "carlos-villa",
+      "name": "Carlos Villa",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "blackcat-2021"
+      ]
+    },
+    {
       "id": "carmen-nunez-carnero",
       "name": "Carmen Nunez Carnero",
       "roles": [
@@ -9132,6 +9205,26 @@
         "exmen-2023",
         "ironman-2026",
         "captainamerica-2022"
+      ]
+    },
+    {
+      "id": "carola-borelli",
+      "name": "Carola Borelli",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "spiderwoman-2024"
+      ]
+    },
+    {
+      "id": "celeste-bronfman",
+      "name": "Celeste Bronfman",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "blackcat-2024"
       ]
     },
     {
@@ -9192,7 +9285,8 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2018/12/22/christian-ward.jpg",
       "orderIds": [
-        "doctorstrange-2025"
+        "doctorstrange-2025",
+        "thor-2018"
       ]
     },
     {
@@ -9202,7 +9296,9 @@
         "Writer"
       ],
       "orderIds": [
-        "ironman-2020"
+        "ironman-2020",
+        "hellcat-2022",
+        "hellcat-2023"
       ]
     },
     {
@@ -9238,6 +9334,26 @@
       ]
     },
     {
+      "id": "dan-watters",
+      "name": "Dan Watters",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "spiderwoman-2027"
+      ]
+    },
+    {
+      "id": "david-lafuente",
+      "name": "David Lafuente",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "hellcat-2008"
+      ]
+    },
+    {
       "id": "david-michelinie",
       "name": "David Michelinie",
       "roles": [
@@ -9247,6 +9363,26 @@
       "orderIds": [
         "venomlp-2022",
         "venomlp2-2023"
+      ]
+    },
+    {
+      "id": "david-pepose",
+      "name": "David Pepose",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "punisher-2024"
+      ]
+    },
+    {
+      "id": "david-wachter",
+      "name": "David Wachter",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "punisher-2024"
       ]
     },
     {
@@ -9282,7 +9418,8 @@
       "image": "https://static.metron.cloud/media/creator/2018/11/11/donny-cates.jpg",
       "orderIds": [
         "Venom-2018",
-        "kinginblack-2021"
+        "kinginblack-2021",
+        "thor-2020"
       ]
     },
     {
@@ -9302,7 +9439,18 @@
         "Artist"
       ],
       "orderIds": [
-        "moonknightfok-2024"
+        "moonknightfok-2024",
+        "blackcat-2024"
+      ]
+    },
+    {
+      "id": "emma-rios",
+      "name": "Emma Ríos",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "firestar-2010"
       ]
     },
     {
@@ -9385,6 +9533,16 @@
       ]
     },
     {
+      "id": "frank-tieri",
+      "name": "Frank Tieri",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "blackknight-2016"
+      ]
+    },
+    {
       "id": "g-willow-wilson",
       "name": "G. Willow Wilson",
       "roles": [
@@ -9392,7 +9550,9 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2018/11/15/Willow-Wilson.jpg",
       "orderIds": [
-        "blackcat-2025"
+        "blackcat-2025",
+        "msmarvel-2014",
+        "msmarvel-2015"
       ]
     },
     {
@@ -9505,6 +9665,17 @@
       ]
     },
     {
+      "id": "iman-vellani",
+      "name": "Iman Vellani",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "msmarvel-2023",
+        "msmarvel-2024"
+      ]
+    },
+    {
       "id": "ivan-fiorelli",
       "name": "Ivan Fiorelli",
       "roles": [
@@ -9561,6 +9732,17 @@
       ]
     },
     {
+      "id": "jason-aaron",
+      "name": "Jason Aaron",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "thor-2018",
+        "punisher-2022"
+      ]
+    },
+    {
       "id": "jed-mackay",
       "name": "Jed MacKay",
       "roles": [
@@ -9576,7 +9758,10 @@
         "moonknight-2026",
         "moonknight-2021",
         "moonknightfok-2024",
-        "vmoonknight-2024"
+        "vmoonknight-2024",
+        "blackcat-2019",
+        "blackcat-2021",
+        "blackcat-2023"
       ]
     },
     {
@@ -9586,7 +9771,8 @@
         "Artist"
       ],
       "orderIds": [
-        "captainamerica-2023"
+        "captainamerica-2023",
+        "punisher-2022"
       ]
     },
     {
@@ -9621,6 +9807,16 @@
       "image": "https://static.metron.cloud/media/creator/2018/11/13/john-romita-jr.jpg",
       "orderIds": [
         "spider-man-2025"
+      ]
+    },
+    {
+      "id": "jonathan-hickman",
+      "name": "Jonathan Hickman",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "thor-2023"
       ]
     },
     {
@@ -9689,6 +9885,36 @@
       ]
     },
     {
+      "id": "karla-pacheco",
+      "name": "Karla Pacheco",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "spiderwoman-2020"
+      ]
+    },
+    {
+      "id": "kate-leth",
+      "name": "Kate Leth",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "hellcat-2016"
+      ]
+    },
+    {
+      "id": "kathryn-immonen",
+      "name": "Kathryn Immonen",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "hellcat-2008"
+      ]
+    },
+    {
       "id": "kelly-thompson",
       "name": "Kelly Thompson",
       "roles": [
@@ -9696,7 +9922,8 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2019/01/09/k-thompson.jpg",
       "orderIds": [
-        "blackwidow-2020"
+        "blackwidow-2020",
+        "jessicajones-2020"
       ]
     },
     {
@@ -9760,6 +9987,16 @@
       "image": "https://static.metron.cloud/media/creator/2018/12/10/louise-simonson.jpg",
       "orderIds": [
         "jeangrey-2023"
+      ]
+    },
+    {
+      "id": "luca-pizzari",
+      "name": "Luca Pizzari",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "blackknight-2016"
       ]
     },
     {
@@ -9840,6 +10077,56 @@
       ]
     },
     {
+      "id": "martin-coccolo",
+      "name": "Martín Cóccolo",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "thor-2023"
+      ]
+    },
+    {
+      "id": "mary-wilshire",
+      "name": "Mary Wilshire",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "firestar-1986"
+      ]
+    },
+    {
+      "id": "mattia-de-iulis",
+      "name": "Mattia De Iulis",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "jessicajones-2020"
+      ]
+    },
+    {
+      "id": "michael-del-mundo",
+      "name": "Michael Del Mundo",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "thor-2018"
+      ]
+    },
+    {
+      "id": "michael-gaydos",
+      "name": "Michael Gaydos",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "jessicajones-2016"
+      ]
+    },
+    {
       "id": "mike-costa",
       "name": "Mike Costa",
       "roles": [
@@ -9857,7 +10144,19 @@
         "Artist"
       ],
       "orderIds": [
-        "daredevilwwf-2024"
+        "daredevilwwf-2024",
+        "blackcat-2019",
+        "blackcat-2023"
+      ]
+    },
+    {
+      "id": "minkyu-jung",
+      "name": "Minkyu Jung",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "msmarvel-2019"
       ]
     },
     {
@@ -9872,6 +10171,16 @@
       ]
     },
     {
+      "id": "nao-fuji",
+      "name": "Nao Fuji",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "blackcat-2019"
+      ]
+    },
+    {
       "id": "nic-klein",
       "name": "Nic Klein",
       "roles": [
@@ -9879,7 +10188,8 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2018/12/24/n-klein.jpg",
       "orderIds": [
-        "infernalhulk-2026"
+        "infernalhulk-2026",
+        "thor-2020"
       ]
     },
     {
@@ -9891,6 +10201,16 @@
       "image": "https://static.metron.cloud/media/creator/2018/12/27/nico-leon.jpeg",
       "orderIds": [
         "milesmorales-2026"
+      ]
+    },
+    {
+      "id": "nina-vakueva",
+      "name": "Nina Vakueva",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "blackcat-2021"
       ]
     },
     {
@@ -9938,6 +10258,16 @@
       ]
     },
     {
+      "id": "paulo-siqueira",
+      "name": "Paulo Siqueira",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "spiderwoman-2020"
+      ]
+    },
+    {
       "id": "pepe-larraz",
       "name": "Pepe Larraz",
       "roles": [
@@ -9946,6 +10276,16 @@
       "image": "https://static.metron.cloud/media/creator/2018/11/11/pepe_larraz.jpeg",
       "orderIds": [
         "spider-man-2025"
+      ]
+    },
+    {
+      "id": "pere-perez",
+      "name": "Pere Pérez",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "spiderwoman-2020"
       ]
     },
     {
@@ -10055,6 +10395,16 @@
       ]
     },
     {
+      "id": "ruairi-coleman",
+      "name": "Ruairí Coleman",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "hellcat-2022"
+      ]
+    },
+    {
       "id": "ryan-north",
       "name": "Ryan North",
       "roles": [
@@ -10078,6 +10428,17 @@
       ]
     },
     {
+      "id": "sabir-pirzada",
+      "name": "Sabir Pirzada",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "msmarvel-2023",
+        "msmarvel-2024"
+      ]
+    },
+    {
       "id": "saladin-ahmed",
       "name": "Saladin Ahmed",
       "roles": [
@@ -10086,7 +10447,8 @@
       "image": "https://static.metron.cloud/media/creator/2019/01/29/s-ahmed.jpg",
       "orderIds": [
         "daredevil-2023",
-        "wolverine-2024"
+        "wolverine-2024",
+        "msmarvel-2019"
       ]
     },
     {
@@ -10097,6 +10459,26 @@
       ],
       "orderIds": [
         "scarletwitch-2023"
+      ]
+    },
+    {
+      "id": "scott-godlewski",
+      "name": "Scott Godlewski",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "msmarvel-2024"
+      ]
+    },
+    {
+      "id": "sean-mckeever",
+      "name": "Sean McKeever",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "firestar-2010"
       ]
     },
     {
@@ -10169,6 +10551,16 @@
       ]
     },
     {
+      "id": "steve-foxe",
+      "name": "Steve Foxe",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "spiderwoman-2024"
+      ]
+    },
+    {
       "id": "steve-mcniven",
       "name": "Steve McNiven",
       "roles": [
@@ -10204,6 +10596,26 @@
       ]
     },
     {
+      "id": "takeshi-miyazawa",
+      "name": "Takeshi Miyazawa",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "msmarvel-2015"
+      ]
+    },
+    {
+      "id": "tini-howard",
+      "name": "Tini Howard",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "captainbritain-2023"
+      ]
+    },
+    {
       "id": "tochi-onyebuchi",
       "name": "Tochi Onyebuchi",
       "roles": [
@@ -10211,6 +10623,16 @@
       ],
       "orderIds": [
         "swcaptainamerica-2022"
+      ]
+    },
+    {
+      "id": "tom-defalco",
+      "name": "Tom DeFalco",
+      "roles": [
+        "Writer"
+      ],
+      "orderIds": [
+        "firestar-1986"
       ]
     },
     {
@@ -10233,6 +10655,16 @@
       ],
       "orderIds": [
         "venom-2026"
+      ]
+    },
+    {
+      "id": "travel-foreman",
+      "name": "Travel Foreman",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "blackcat-2019"
       ]
     },
     {
@@ -10259,6 +10691,16 @@
       ]
     },
     {
+      "id": "vasco-georgiev",
+      "name": "Vasco Georgiev",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "captainbritain-2023"
+      ]
+    },
+    {
       "id": "victor-lavalle",
       "name": "Victor LaValle",
       "roles": [
@@ -10266,6 +10708,16 @@
       ],
       "orderIds": [
         "blackpanther-2026"
+      ]
+    },
+    {
+      "id": "vincenzo-carratu",
+      "name": "Vincenzo Carratú",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "blackcat-2023"
       ]
     },
     {
