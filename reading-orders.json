@@ -1110,6 +1110,44 @@
       ]
     },
     {
+      "id": "jessicajones-2020",
+      "title": "Jessica Jones: Blind Spot (2020)",
+      "category": "limited",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 8689,
+          "label": "Jessica Jones: Blind Spot (2020) #1",
+          "note": "In stores 2020-01-15"
+        },
+        {
+          "metronId": 8879,
+          "label": "Jessica Jones: Blind Spot (2020) #2",
+          "note": "In stores 2020-01-29"
+        },
+        {
+          "metronId": 9427,
+          "label": "Jessica Jones: Blind Spot (2020) #3",
+          "note": "In stores 2020-02-12"
+        },
+        {
+          "metronId": 9829,
+          "label": "Jessica Jones: Blind Spot (2020) #4",
+          "note": "In stores 2020-02-26"
+        },
+        {
+          "metronId": 10107,
+          "label": "Jessica Jones: Blind Spot (2020) #5",
+          "note": "In stores 2020-03-11"
+        },
+        {
+          "metronId": 10625,
+          "label": "Jessica Jones: Blind Spot (2020) #6",
+          "note": "In stores 2020-03-25"
+        }
+      ]
+    },
+    {
       "id": "jessicajones-2027",
       "title": "Jessica Jones: Alias (2027)",
       "category": "limited",
@@ -8600,6 +8638,7 @@
       "name": "Jessica Jones",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/Jessica_Jones_%28Earth-616%29_from_New_Avengers_Vol_2_1_Promotional_0001.jpg/revision/latest?cb=20110116194841",
       "orderIds": [
+        "jessicajones-2020",
         "jessicajones-2027"
       ]
     },
