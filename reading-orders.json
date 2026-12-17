@@ -550,6 +550,39 @@
       ]
     },
     {
+      "id": "blackcat-2023",
+      "title": "Mary Jane &  Black Cat (2023)",
+      "category": "limited",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 53292,
+          "label": "Mary Jane & Black Cat (2023) #1",
+          "note": "In stores 2022-12-21"
+        },
+        {
+          "metronId": 54048,
+          "label": "Mary Jane & Black Cat (2023) #2",
+          "note": "In stores 2023-01-11"
+        },
+        {
+          "metronId": 54999,
+          "label": "Mary Jane & Black Cat (2023) #3",
+          "note": "In stores 2023-02-15"
+        },
+        {
+          "metronId": 56758,
+          "label": "Mary Jane & Black Cat (2023) #4",
+          "note": "In stores 2023-03-08"
+        },
+        {
+          "metronId": 61856,
+          "label": "Mary Jane & Black Cat (2023) #5",
+          "note": "In stores 2023-04-26"
+        }
+      ]
+    },
+    {
       "id": "blackcat-2024",
       "title": "Jackpot and Black Cat (2024)",
       "category": "limited",
@@ -8366,6 +8399,7 @@
       "name": "Black Cat",
       "image": "https://static.wikia.nocookie.net/inconsistently-admirable/images/3/3e/Amazing_Spider-Man_Vol_5_21_Marvel_Battle_Lines_Variant.webp/revision/latest?cb=20260426182458",
       "orderIds": [
+        "blackcat-2023",
         "blackcat-2024",
         "blackcat-2019",
         "blackcat-2021",
