@@ -550,107 +550,9 @@
       ]
     },
     {
-      "id": "blackcat-2025",
-      "title": "Black Cat (2025)",
-      "category": "limited",
-      "summary": "Black Cat (2025)",
-      "entries": [
-        {
-          "metronId": 151131,
-          "label": "Black Cat (2025) #1",
-          "note": "In stores 2025-08-20"
-        },
-        {
-          "metronId": 153823,
-          "label": "Black Cat (2025) #2",
-          "note": "In stores 2025-09-24"
-        },
-        {
-          "metronId": 156270,
-          "label": "Black Cat (2025) #3",
-          "note": "In stores 2025-10-29"
-        },
-        {
-          "metronId": 157196,
-          "label": "Black Cat (2025) #4",
-          "note": "In stores 2025-11-26"
-        },
-        {
-          "metronId": 158203,
-          "label": "Black Cat (2025) #5",
-          "note": "In stores 2025-12-17"
-        },
-        {
-          "metronId": 159060,
-          "label": "Black Cat (2025) #6",
-          "note": "In stores 2026-01-14"
-        },
-        {
-          "metronId": 161509,
-          "label": "Black Cat (2025) #7",
-          "note": "In stores 2026-02-11"
-        },
-        {
-          "metronId": 163017,
-          "label": "Black Cat (2025) #8",
-          "note": "In stores 2026-03-11"
-        },
-        {
-          "metronId": 163870,
-          "label": "Black Cat (2025) #9",
-          "note": "In stores 2026-04-08"
-        },
-        {
-          "metronId": 169058,
-          "label": "Black Cat (2025) #10",
-          "note": "In stores 2026-05-13"
-        },
-        {
-          "metronId": 170868,
-          "label": "Black Cat (2025) #11",
-          "note": "In stores 2026-06-10"
-        },
-        {
-          "metronId": 171809,
-          "label": "Black Cat (2025) #12",
-          "note": "In stores 2026-07-08"
-        },
-        {
-          "metronId": 174325,
-          "label": "Black Cat (2025) #13",
-          "note": "In stores 2026-08-26"
-        },
-        {
-          "metronId": 174351,
-          "label": "Black Cat (2025) #14",
-          "note": "In stores 2026-09-09"
-        },
-        {
-          "metronId": 181796,
-          "label": "Black Cat (2025) #15",
-          "note": "In stores 2026-10-14"
-        },
-        {
-          "metronId": 185197,
-          "label": "Black Cat (2025) #16",
-          "note": "In stores 2026-11-11"
-        },
-        {
-          "metronId": 187654,
-          "label": "Black Cat (2025) #17",
-          "note": "In stores 2026-12-09"
-        },
-        {
-          "metronId": 189381,
-          "label": "Black Cat (2025) #18",
-          "note": "In stores 2027-01-13"
-        }
-      ]
-    },
-    {
       "id": "blackknight-2021",
       "title": "Black Knight: Curse of the Ebony Blade (2021)",
-      "category": "limited",
+      "category": "ongoing",
       "summary": "From Metron. Rerun the script to add new issues.",
       "entries": [
         {
@@ -2201,6 +2103,162 @@
           "metronId": 190022,
           "label": "Avengers (2027) #3",
           "note": "In stores 2027-01-27"
+        }
+      ]
+    },
+    {
+      "id": "blackcat-2021",
+      "title": "Black Cat (2021)",
+      "category": "ongoing",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 19960,
+          "label": "Black Cat (2021) #1",
+          "note": "In stores 2020-12-16"
+        },
+        {
+          "metronId": 23178,
+          "label": "Black Cat (2021) #2",
+          "note": "In stores 2021-01-20"
+        },
+        {
+          "metronId": 25389,
+          "label": "Black Cat (2021) #3",
+          "note": "In stores 2021-02-24"
+        },
+        {
+          "metronId": 27927,
+          "label": "Black Cat (2021) #4",
+          "note": "In stores 2021-03-31"
+        },
+        {
+          "metronId": 28830,
+          "label": "Black Cat (2021) #5",
+          "note": "In stores 2021-04-14"
+        },
+        {
+          "metronId": 30377,
+          "label": "Black Cat (2021) #6",
+          "note": "In stores 2021-05-12"
+        },
+        {
+          "metronId": 31283,
+          "label": "Black Cat (2021) #7",
+          "note": "In stores 2021-06-02"
+        },
+        {
+          "metronId": 34967,
+          "label": "Black Cat (2021) #8",
+          "note": "In stores 2021-07-28"
+        },
+        {
+          "metronId": 36476,
+          "label": "Black Cat (2021) #9",
+          "note": "In stores 2021-08-18"
+        },
+        {
+          "metronId": 38583,
+          "label": "Black Cat (2021) #10",
+          "note": "In stores 2021-09-29"
+        }
+      ]
+    },
+    {
+      "id": "blackcat-2025",
+      "title": "Black Cat (2025)",
+      "category": "ongoing",
+      "summary": "Black Cat (2025)",
+      "entries": [
+        {
+          "metronId": 151131,
+          "label": "Black Cat (2025) #1",
+          "note": "In stores 2025-08-20"
+        },
+        {
+          "metronId": 153823,
+          "label": "Black Cat (2025) #2",
+          "note": "In stores 2025-09-24"
+        },
+        {
+          "metronId": 156270,
+          "label": "Black Cat (2025) #3",
+          "note": "In stores 2025-10-29"
+        },
+        {
+          "metronId": 157196,
+          "label": "Black Cat (2025) #4",
+          "note": "In stores 2025-11-26"
+        },
+        {
+          "metronId": 158203,
+          "label": "Black Cat (2025) #5",
+          "note": "In stores 2025-12-17"
+        },
+        {
+          "metronId": 159060,
+          "label": "Black Cat (2025) #6",
+          "note": "In stores 2026-01-14"
+        },
+        {
+          "metronId": 161509,
+          "label": "Black Cat (2025) #7",
+          "note": "In stores 2026-02-11"
+        },
+        {
+          "metronId": 163017,
+          "label": "Black Cat (2025) #8",
+          "note": "In stores 2026-03-11"
+        },
+        {
+          "metronId": 163870,
+          "label": "Black Cat (2025) #9",
+          "note": "In stores 2026-04-08"
+        },
+        {
+          "metronId": 169058,
+          "label": "Black Cat (2025) #10",
+          "note": "In stores 2026-05-13"
+        },
+        {
+          "metronId": 170868,
+          "label": "Black Cat (2025) #11",
+          "note": "In stores 2026-06-10"
+        },
+        {
+          "metronId": 171809,
+          "label": "Black Cat (2025) #12",
+          "note": "In stores 2026-07-08"
+        },
+        {
+          "metronId": 174325,
+          "label": "Black Cat (2025) #13",
+          "note": "In stores 2026-08-26"
+        },
+        {
+          "metronId": 174351,
+          "label": "Black Cat (2025) #14",
+          "note": "In stores 2026-09-09"
+        },
+        {
+          "metronId": 181796,
+          "label": "Black Cat (2025) #15",
+          "note": "In stores 2026-10-14"
+        },
+        {
+          "metronId": 185197,
+          "label": "Black Cat (2025) #16",
+          "note": "In stores 2026-11-11"
+        },
+        {
+          "metronId": 187654,
+          "label": "Black Cat (2025) #17",
+          "note": "In stores 2026-12-09"
+        },
+        {
+          "metronId": 189381,
+          "label": "Black Cat (2025) #18",
+          "note": "In stores 2027-01-13"
         }
       ]
     },
@@ -8212,6 +8270,7 @@
       "name": "Black Cat",
       "image": "https://static.wikia.nocookie.net/inconsistently-admirable/images/3/3e/Amazing_Spider-Man_Vol_5_21_Marvel_Battle_Lines_Variant.webp/revision/latest?cb=20260426182458",
       "orderIds": [
+        "blackcat-2021",
         "blackcat-2025"
       ]
     },
