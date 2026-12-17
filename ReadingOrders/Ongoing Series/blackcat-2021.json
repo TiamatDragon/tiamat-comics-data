@@ -1,0 +1,58 @@
+{
+  "id": "blackcat-2021",
+  "title": "Black Cat (2021)",
+  "category": "ongoing",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 19960,
+      "label": "Black Cat (2021) #1",
+      "note": "In stores 2020-12-16"
+    },
+    {
+      "metronId": 23178,
+      "label": "Black Cat (2021) #2",
+      "note": "In stores 2021-01-20"
+    },
+    {
+      "metronId": 25389,
+      "label": "Black Cat (2021) #3",
+      "note": "In stores 2021-02-24"
+    },
+    {
+      "metronId": 27927,
+      "label": "Black Cat (2021) #4",
+      "note": "In stores 2021-03-31"
+    },
+    {
+      "metronId": 28830,
+      "label": "Black Cat (2021) #5",
+      "note": "In stores 2021-04-14"
+    },
+    {
+      "metronId": 30377,
+      "label": "Black Cat (2021) #6",
+      "note": "In stores 2021-05-12"
+    },
+    {
+      "metronId": 31283,
+      "label": "Black Cat (2021) #7",
+      "note": "In stores 2021-06-02"
+    },
+    {
+      "metronId": 34967,
+      "label": "Black Cat (2021) #8",
+      "note": "In stores 2021-07-28"
+    },
+    {
+      "metronId": 36476,
+      "label": "Black Cat (2021) #9",
+      "note": "In stores 2021-08-18"
+    },
+    {
+      "metronId": 38583,
+      "label": "Black Cat (2021) #10",
+      "note": "In stores 2021-09-29"
+    }
+  ]
+}
