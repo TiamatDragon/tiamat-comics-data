@@ -1110,6 +1110,24 @@
       ]
     },
     {
+      "id": "jessicajones-2027",
+      "title": "Jessica Jones: Alias (2027)",
+      "category": "limited",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 187912,
+          "label": "Jessica Jones: Alias (2027) #1",
+          "note": "In stores 2026-12-23"
+        },
+        {
+          "metronId": 190025,
+          "label": "Jessica Jones: Alias (2027) #2",
+          "note": "In stores 2027-01-27"
+        }
+      ]
+    },
+    {
       "id": "knull-2026",
       "title": "Knull (2026)",
       "category": "limited",
@@ -8581,7 +8599,9 @@
       "id": "jessica-jones",
       "name": "Jessica Jones",
       "image": "https://static.wikia.nocookie.net/marveldatabase/images/8/84/Jessica_Jones_%28Earth-616%29_from_New_Avengers_Vol_2_1_Promotional_0001.jpg/revision/latest?cb=20110116194841",
-      "orderIds": []
+      "orderIds": [
+        "jessicajones-2027"
+      ]
     },
     {
       "id": "knull",
