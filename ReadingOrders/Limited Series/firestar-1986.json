@@ -1,0 +1,28 @@
+{
+  "id": "firestar-1986",
+  "title": "Firestar (1986)",
+  "category": "limited",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 29455,
+      "label": "Firestar (1986) #1",
+      "note": null
+    },
+    {
+      "metronId": 29456,
+      "label": "Firestar (1986) #2",
+      "note": null
+    },
+    {
+      "metronId": 29457,
+      "label": "Firestar (1986) #3",
+      "note": null
+    },
+    {
+      "metronId": 29458,
+      "label": "Firestar (1986) #4",
+      "note": null
+    }
+  ]
+}
