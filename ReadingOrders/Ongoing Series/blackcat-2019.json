@@ -1,0 +1,68 @@
+{
+  "id": "blackcat-2019",
+  "title": "Black Cat (2019)",
+  "category": "ongoing",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 2672,
+      "label": "Black Cat (2019) #1",
+      "note": "In stores 2019-06-05"
+    },
+    {
+      "metronId": 3336,
+      "label": "Black Cat (2019) #2",
+      "note": "In stores 2019-07-10"
+    },
+    {
+      "metronId": 4315,
+      "label": "Black Cat (2019) #3",
+      "note": "In stores 2019-08-07"
+    },
+    {
+      "metronId": 5219,
+      "label": "Black Cat (2019) #4",
+      "note": "In stores 2019-09-11"
+    },
+    {
+      "metronId": 5950,
+      "label": "Black Cat (2019) #5",
+      "note": "In stores 2019-10-02"
+    },
+    {
+      "metronId": 7106,
+      "label": "Black Cat (2019) #6",
+      "note": "In stores 2019-11-06"
+    },
+    {
+      "metronId": 7777,
+      "label": "Black Cat (2019) #7",
+      "note": "In stores 2019-12-04"
+    },
+    {
+      "metronId": 8388,
+      "label": "Black Cat (2019) #8",
+      "note": "In stores 2020-01-08"
+    },
+    {
+      "metronId": 9112,
+      "label": "Black Cat (2019) #9",
+      "note": "In stores 2020-02-05"
+    },
+    {
+      "metronId": 9940,
+      "label": "Black Cat (2019) #10",
+      "note": "In stores 2020-03-04"
+    },
+    {
+      "metronId": 13602,
+      "label": "Black Cat (2019) #11",
+      "note": "In stores 2020-06-10"
+    },
+    {
+      "metronId": 15780,
+      "label": "Black Cat (2019) #12",
+      "note": "In stores 2020-08-05"
+    }
+  ]
+}
