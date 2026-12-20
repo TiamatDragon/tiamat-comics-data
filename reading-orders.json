@@ -8950,6 +8950,14 @@
       ]
     },
     {
+      "id": "magik",
+      "name": "Magik",
+      "image": "https://comicvine.gamespot.com/a/uploads/original/11137/111378174/9980854-magikintropic.png",
+      "orderIds": [
+        "magik-2025"
+      ]
+    },
+    {
       "id": "magneto",
       "name": "Magneto",
       "image": "https://static.metron.cloud/media/character/2018/12/27/magneto.jpg",
