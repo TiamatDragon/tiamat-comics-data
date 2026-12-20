@@ -1603,6 +1603,39 @@
       ]
     },
     {
+      "id": "shadowcat-2025",
+      "title": "Wolverine and Kitty Pryde (2025)",
+      "category": "limited",
+      "summary": "From Metron. Rerun the script to add new issues.",
+      "entries": [
+        {
+          "metronId": 143261,
+          "label": "Wolverine and Kitty Pryde (2025) #1",
+          "note": "In stores 2025-04-30"
+        },
+        {
+          "metronId": 146776,
+          "label": "Wolverine and Kitty Pryde (2025) #2",
+          "note": "In stores 2025-05-28"
+        },
+        {
+          "metronId": 148928,
+          "label": "Wolverine and Kitty Pryde (2025) #3",
+          "note": "In stores 2025-06-25"
+        },
+        {
+          "metronId": 149114,
+          "label": "Wolverine and Kitty Pryde (2025) #4",
+          "note": "In stores 2025-07-09"
+        },
+        {
+          "metronId": 151665,
+          "label": "Wolverine and Kitty Pryde (2025) #5",
+          "note": "In stores 2025-08-27"
+        }
+      ]
+    },
+    {
       "id": "storm-2026",
       "title": "Storm: Earth's Mightiest Mutant (2026)",
       "category": "limited",
@@ -8945,6 +8978,12 @@
       ]
     },
     {
+      "id": "shadowcat",
+      "name": "Shadowcat",
+      "image": "https://cdn.svc.asmodee.net/production-amgcom/uploads/image-converter/2024/02/02212024-CP96_Transmission-Image_1-768x904.webp",
+      "orderIds": []
+    },
+    {
       "id": "spider-gwen",
       "name": "Spider-Gwen",
       "image": "https://imgc.allpostersimages.com/img/posters/trends-international-marvel-spider-gwen-ghost-spider-comic-ghost-spider-1_u-l-q1rfxak0.jpg?artHeight=550&artPerspective=y&artWidth=550&dodropshadow=1&background=ffffff",
@@ -9025,6 +9064,7 @@
       "name": "Wolverine",
       "image": "https://cdn.mos.cms.futurecdn.net/vxcLorRdyZPjbmoZ7Sf6VQ-650-80.jpg.webp",
       "orderIds": [
+        "shadowcat-2025",
         "wolverine-2024"
       ]
     },
