@@ -1,0 +1,33 @@
+{
+  "id": "magik-2026",
+  "title": "Magik and Colossus (2026)",
+  "category": "limited",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 161150,
+      "label": "Magik and Colossus (2026) #1",
+      "note": "In stores 2026-02-04"
+    },
+    {
+      "metronId": 163023,
+      "label": "Magik and Colossus (2026) #2",
+      "note": "In stores 2026-03-11"
+    },
+    {
+      "metronId": 164283,
+      "label": "Magik and Colossus (2026) #3",
+      "note": "In stores 2026-04-15"
+    },
+    {
+      "metronId": 169063,
+      "label": "Magik and Colossus (2026) #4",
+      "note": "In stores 2026-05-13"
+    },
+    {
+      "metronId": 171288,
+      "label": "Magik and Colossus (2026) #5",
+      "note": "In stores 2026-06-17"
+    }
+  ]
+}
