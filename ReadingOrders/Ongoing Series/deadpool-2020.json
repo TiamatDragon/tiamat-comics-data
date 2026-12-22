@@ -1,0 +1,58 @@
+{
+  "id": "deadpool-2020",
+  "title": "Deadpool (2020)",
+  "category": "ongoing",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 7508,
+      "label": "Deadpool (2020) #1",
+      "note": "In stores 2019-11-20"
+    },
+    {
+      "metronId": 8387,
+      "label": "Deadpool (2020) #2",
+      "note": "In stores 2020-01-08"
+    },
+    {
+      "metronId": 9658,
+      "label": "Deadpool (2020) #3",
+      "note": "In stores 2020-02-19"
+    },
+    {
+      "metronId": 10309,
+      "label": "Deadpool (2020) #4",
+      "note": "In stores 2020-03-18"
+    },
+    {
+      "metronId": 13604,
+      "label": "Deadpool (2020) #5",
+      "note": "In stores 2020-06-10"
+    },
+    {
+      "metronId": 15777,
+      "label": "Deadpool (2020) #6",
+      "note": "In stores 2020-08-05"
+    },
+    {
+      "metronId": 17423,
+      "label": "Deadpool (2020) #7",
+      "note": "In stores 2020-10-07"
+    },
+    {
+      "metronId": 18328,
+      "label": "Deadpool (2020) #8",
+      "note": "In stores 2020-11-04"
+    },
+    {
+      "metronId": 19961,
+      "label": "Deadpool (2020) #9",
+      "note": "In stores 2020-12-16"
+    },
+    {
+      "metronId": 23699,
+      "label": "Deadpool (2020) #10",
+      "note": "In stores 2021-01-27"
+    }
+  ]
+}
