@@ -1,0 +1,58 @@
+{
+  "id": "deadpool-2023",
+  "title": "Deadpool (2023)",
+  "category": "ongoing",
+  "summary": "From Metron. Rerun the script to add new issues.",
+  "entries": [
+    {
+      "metronId": 52844,
+      "label": "Deadpool (2023) #1",
+      "note": "In stores 2022-11-02"
+    },
+    {
+      "metronId": 53273,
+      "label": "Deadpool (2023) #2",
+      "note": "In stores 2022-12-14"
+    },
+    {
+      "metronId": 54373,
+      "label": "Deadpool (2023) #3",
+      "note": "In stores 2023-01-18"
+    },
+    {
+      "metronId": 55017,
+      "label": "Deadpool (2023) #4",
+      "note": "In stores 2023-02-22"
+    },
+    {
+      "metronId": 58689,
+      "label": "Deadpool (2023) #5",
+      "note": "In stores 2023-03-29"
+    },
+    {
+      "metronId": 61852,
+      "label": "Deadpool (2023) #6",
+      "note": "In stores 2023-04-26"
+    },
+    {
+      "metronId": 65694,
+      "label": "Deadpool (2023) #7",
+      "note": "In stores 2023-05-31"
+    },
+    {
+      "metronId": 67073,
+      "label": "Deadpool (2023) #8",
+      "note": "In stores 2023-06-28"
+    },
+    {
+      "metronId": 71019,
+      "label": "Deadpool (2023) #9",
+      "note": "In stores 2023-07-26"
+    },
+    {
+      "metronId": 73140,
+      "label": "Deadpool (2023) #10",
+      "note": "In stores 2023-08-23"
+    }
+  ]
+}
