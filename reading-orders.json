@@ -9479,7 +9479,8 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2021/05/11/a-wong.jpg",
       "orderIds": [
-        "captainmarvel-2023"
+        "captainmarvel-2023",
+        "deadpool-2023"
       ]
     },
     {
@@ -9501,7 +9502,9 @@
       "image": "https://static.metron.cloud/media/creator/2023/03/18/a-allen.jpg",
       "orderIds": [
         "doctorstrange-2025",
-        "xorcists-2024"
+        "xorcists-2024",
+        "magik-2026",
+        "magik-2025"
       ]
     },
     {
@@ -9536,7 +9539,8 @@
         "Writer"
       ],
       "orderIds": [
-        "jessicajones-2016"
+        "jessicajones-2016",
+        "jessicajones-2027"
       ]
     },
     {
@@ -9675,6 +9679,16 @@
       ]
     },
     {
+      "id": "chris-bachalo",
+      "name": "Chris Bachalo",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "deadpool-2020"
+      ]
+    },
+    {
       "id": "chris-claremont",
       "name": "Chris Claremont",
       "roles": [
@@ -9683,7 +9697,8 @@
       "image": "https://static.metron.cloud/media/creator/2018/11/15/chris-claremont.jpg",
       "orderIds": [
         "Gambit-2022",
-        "gambit-2026"
+        "gambit-2026",
+        "shadowcat-2025"
       ]
     },
     {
@@ -9730,7 +9745,8 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2021/05/24/c-ziglar.jpg",
       "orderIds": [
-        "milesmorales-2023"
+        "milesmorales-2023",
+        "deadpool-2024"
       ]
     },
     {
@@ -9741,6 +9757,16 @@
       ],
       "orderIds": [
         "captainamerica-2022"
+      ]
+    },
+    {
+      "id": "damian-couceiro",
+      "name": "Damian Couceiro",
+      "roles": [
+        "Artist"
+      ],
+      "orderIds": [
+        "shadowcat-2025"
       ]
     },
     {
@@ -9995,7 +10021,9 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2018/12/31/g-peralta.jpg",
       "orderIds": [
-        "xorcists-2024"
+        "xorcists-2024",
+        "magik-2026",
+        "magik-2025"
       ]
     },
     {
@@ -10333,7 +10361,8 @@
       "image": "https://static.metron.cloud/media/creator/2019/01/09/k-thompson.jpg",
       "orderIds": [
         "blackwidow-2020",
-        "jessicajones-2020"
+        "jessicajones-2020",
+        "deadpool-2020"
       ]
     },
     {
@@ -10493,7 +10522,8 @@
         "Artist"
       ],
       "orderIds": [
-        "thor-2023"
+        "thor-2023",
+        "deadpool-2023"
       ]
     },
     {
@@ -10533,7 +10563,8 @@
         "Artist"
       ],
       "orderIds": [
-        "jessicajones-2016"
+        "jessicajones-2016",
+        "jessicajones-2027"
       ]
     },
     {
@@ -10653,7 +10684,8 @@
       ],
       "image": "https://static.metron.cloud/media/creator/2019/05/22/p-villanelli.jpeg",
       "orderIds": [
-        "blackwidow-2024"
+        "blackwidow-2024",
+        "spidergwen-2025"
       ]
     },
     {
@@ -10779,7 +10811,8 @@
       "image": "https://static.metron.cloud/media/creator/2019/02/25/r-antonio.jpg",
       "orderIds": [
         "cylcops-2026",
-        "jeangrey-2027"
+        "jeangrey-2027",
+        "deadpool-2024"
       ]
     },
     {
@@ -10957,7 +10990,8 @@
       "orderIds": [
         "blackwidow-2024",
         "daredevil-2026",
-        "phoenix-2024"
+        "phoenix-2024",
+        "spidergwen-2025"
       ]
     },
     {
